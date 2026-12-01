@@ -1,21 +1,21 @@
 {
-  "fetched": "2026-11-30T17:23:29+00:00",
+  "fetched": "2026-12-01T13:17:04+00:00",
   "western": [
     {
       "name": "BBC News",
       "site": "https://www.bbc.com/news",
       "headlines": [
         {
-          "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
-          "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro"
+          "title": "Channel 4 board member resigns over Huw Edwards documentary",
+          "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do"
         },
         {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
-          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+          "title": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o"
         },
         {
-          "title": "Two men plead guilty to burglary at home of William and Catherine",
-          "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o"
+          "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
         }
       ]
     },
@@ -24,16 +24,16 @@
       "site": "https://www.cnn.com",
       "headlines": [
         {
-          "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-          "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"
+          "title": "‘Slopaganda’ is Oxford’s Word of the Year",
+          "url": "https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli"
         },
         {
-          "title": "Why being active isn’t the whole story for bone health",
-          "url": "https://www.cnn.com/2026/11/30/health/exercise-for-stronger-bones-wellness"
+          "title": "Kwame Adusei on Ghanaian fashion, designing for curves and dressing beyond gender",
+          "url": "https://www.cnn.com/world/africa/kwame-adusei-ghanaian-fashion-designing-for-curves-beyond-gender-spc"
         },
         {
-          "title": "Tinsel, trees and a hologram: Melania Trump unveils White House holiday decor",
-          "url": "https://www.cnn.com/2026/11/30/politics/melania-trump-white-house-holiday-decor"
+          "title": "Alaskan bush pilot whose plane was confiscated over a six-pack touches down at Supreme Court",
+          "url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture"
         }
       ]
     },
@@ -42,16 +42,16 @@
       "site": "https://www.theguardian.com/international",
       "headlines": [
         {
-          "title": "US energy projects are getting dirtier as House considers fast-track approvals",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters"
+          "title": "Funeral director charged after remains of 315 people found in Nevada desert",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/funeral-director-charged-remains-315-people-found-nevada-desert"
         },
         {
-          "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value"
+          "title": "Ford to end German car production after nearly a century",
+          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
         },
         {
-          "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-          "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "site": "https://www.foxnews.com",
       "headlines": [
         {
-          "title": "American chocolate entrepreneur, friend executed in Panama as police probe possible murder-for-hire plot",
-          "url": "https://www.foxnews.com/us/american-chocolate-entrepreneur-friend-executed-panama-police-probe-possible-murder-hire-plot"
+          "title": "Customs officials bust smugglers packing nearly 700 venomous creatures in luggage",
+          "url": "https://www.foxnews.com/travel/customs-officials-bust-smugglers-packing-nearly-700-venomous-creatures-luggage"
         },
         {
-          "title": "Kate Spade Outlet Cyber Monday deals include crossbody bags and totes starting at just $25",
-          "url": "https://www.foxnews.com/deals/kate-spade-cyber-monday-deal"
+          "title": "Fraternity brother killed in Thanksgiving morning crash after college classmate allegedly drove drunk",
+          "url": "https://www.foxnews.com/us/fraternity-brother-killed-thanksgiving-morning-crash-college-classmate-allegedly-drove-drunk"
         },
         {
-          "title": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
-          "url": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard"
+          "title": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
+          "url": "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says"
         }
       ]
     },
@@ -78,16 +78,16 @@
       "site": "https://www.dw.com/en",
       "headlines": [
         {
-          "title": "Ulay: From art heist to performance art",
-          "url": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012"
+          "title": "Great Sea Interconnector (GSI) project: Electricity cable linking Greece, Cyprus and Israel faces political and financial hurdles",
+          "url": "https://www.dw.com/en/great-sea-interconnector-gsi-project-electricity-cable-linking-greece-cyprus-and-israel-faces-political-and-financial-hurdles/a-80105761"
         },
         {
-          "title": "Germany: Trier shuts Christmas market over security threat",
-          "url": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995"
+          "title": "North Korea's Kim Jong Un meets China's Xi in Beijing",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010"
         },
         {
-          "title": "Spain's new PM Feijoo: A steady hand with a balancing act",
-          "url": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067"
+          "title": "Israel might have committed war crimes in Lebanon — UN",
+          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722"
         }
       ]
     }
@@ -98,16 +98,16 @@
       "site": "https://tass.com",
       "headlines": [
         {
-          "title": "Man sentenced to two years for threats against Zelensky on Telegram",
-          "url": "https://tass.com/society/2227139"
+          "title": "Russian real sector developing, opening new opportunities — Putin",
+          "url": "https://tass.com/politics/2227583"
         },
         {
-          "title": "Italy, Belgium rotate their contingents at Lithuania’s Zokniai Air Base",
-          "url": "https://tass.com/world/2227137"
+          "title": "Digital ruble already used by nearly 290,000 people — Putin",
+          "url": "https://tass.com/politics/2227585"
         },
         {
-          "title": "Berlin makes clear to Kiev that expanding conflict unacceptable — German chancellor",
-          "url": "https://tass.com/world/2227131"
+          "title": "Ford to end vehicle production in Germany — TV",
+          "url": "https://tass.com/economy/2227581"
         }
       ],
       "country": "Russia"
@@ -117,16 +117,16 @@
       "site": "https://www.rt.com",
       "headlines": [
         {
-          "title": "Britain’s attack submarines unfit to challenge Russia – Telegraph",
-          "url": "https://rt-english.com/news/649508-britain-attack-submarines-unfit-russia/"
+          "title": "Bangladesh secures two years of Russian nuclear fuel",
+          "url": "https://rt-english.com/news/649559-bangladesh-russia-nuclear-fuel/"
         },
         {
-          "title": "NATO 3.0 needs a bank: Is the DSRB the solution?",
-          "url": "https://rt-english.com/news/649509-nato-bank-defense-project/"
+          "title": "AI-powered hackers target Canadian government",
+          "url": "https://rt-english.com/news/649556-canada-ai-cyberattack-government-websites/"
         },
         {
-          "title": "US risks ‘economic crisis of the century’ if Trump renews war – Tehran",
-          "url": "https://rt-english.com/news/649499-iran-us-warning-economic-crisis/"
+          "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
+          "url": "https://rt-english.com/news/649545-merz-meloni-zelensky-rebuke/"
         }
       ],
       "country": "Russia"
@@ -136,16 +136,16 @@
       "site": "https://www.presstv.co.uk",
       "headlines": [
         {
-          "title": "Iran will ‘soon’ execute plans to break US naval blockade: Navy chief",
-          "url": "https://www.presstv.co.uk/Detail/2026/11/30/781997/navy-commander-enemy-will-clearly-see-iran-breaking-blockade"
+          "title": "Iran dismantles six US-Israeli-linked terrorist cells in southeastern province, arrests 20 suspects",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/01/782067/iran-dismantles-six-us-israeli-linked-terrorist-cells-in-southeastern-province-arrests-20-suspects"
         },
         {
-          "title": "Iran’s decisive attacks have rendered regional US bases ‘unusable’: IRGC",
-          "url": "https://www.presstv.co.uk/Detail/2026/11/30/781998/irans-decisive-attacks-have-made-regional-us-bases-unusable-irgc"
+          "title": "Iran's UN envoy says US allegations can't conceal its complicity in Gaza crimes",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/01/782054/irans-un-envoy-rejects-us-allegations-says-it-cant-conceal-complicity-in-gaza-crimes"
         },
         {
-          "title": "Grit and goals: Iran’s unstoppable rise in Asian beach soccer with fifth continental title",
-          "url": "https://www.presstv.co.uk/Detail/2026/11/30/781985/five-crowns-and-counting-irans-beach-soccer-dynasty-rolls-on"
+          "title": "From Hormuz to Congress: How war on Iran defeated Republicans",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/01/782056/from-hormuz-to-congress-how-the-iran-war-defeated-republicans"
         }
       ],
       "country": "Iran"
@@ -155,16 +155,16 @@
       "site": "https://www.cgtn.com",
       "headlines": [
         {
-          "title": "Likud denies Netanyahu proposed power-sharing rotation with Eisenkot",
-          "url": "https://news.cgtn.com/news/2026-11-30/Likud-denies-Netanyahu-proposed-power-sharing-rotation-with-Eisenkot-1Su9R0Lgq2I/p.html"
+          "title": "Why China-ASEAN Free Trade Area 3.0 Upgrade Protocol matters",
+          "url": "https://news.cgtn.com/news/2026-12-01/Why-China-ASEAN-Free-Trade-Area-3-0-Upgrade-Protocol-matters-1SvGIYCRpi8/p.html"
         },
         {
-          "title": "DPRK top leader to pay state visit to China",
-          "url": "https://news.cgtn.com/news/2026-11-30/DPRK-top-leader-to-pay-state-visit-to-China-1Sua6iVsrg4/p.html"
+          "title": "China calls for genuine, lasting Gaza ceasefire",
+          "url": "https://news.cgtn.com/news/2026-12-01/China-calls-for-genuine-lasting-Gaza-ceasefire-1SvSQhbmGju/p.html"
         },
         {
-          "title": "Spain's right-wing parties secure majority as vote count nears end",
-          "url": "https://news.cgtn.com/news/2026-11-30/Spain-s-right-wing-parties-secure-majority-as-vote-count-nears-end-1Su58CbHZKg/p.html"
+          "title": "9 countries sign agreement to launch defense bank",
+          "url": "https://news.cgtn.com/news/2026-12-01/9-countries-sign-agreement-to-launch-defense-bank-1SvPemLUdqg/p.html"
         }
       ],
       "country": "China"
@@ -174,16 +174,16 @@
       "site": "https://www.thehindu.com",
       "headlines": [
         {
-          "title": "TVK govt. bungled in the Supreme Court on Cauvery issue, says Stalin",
-          "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/tvk-govt-bungled-in-the-supreme-court-on-cauvery-issue-says-stalin/article71761839.ece"
+          "title": "Six Rayalaseema districts set for final phase of panchayat polls",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-rayalaseema-districts-set-for-final-phase-of-panchayat-polls/article71765055.ece"
         },
         {
-          "title": "Vietnam court commutes 'thousands' of death sentences, says state media",
-          "url": "https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece"
+          "title": "Special Parliament session on delimitation LIVE: Initial tally says 316 Ayes, 148 Noes, 1 Abstention; paper ballots being collected",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
         },
         {
-          "title": "Special Parliamentary session on Delimitation LIVE: The Bill will take India to a open Hindu electorate, says Owaisi; Rijiju says Congress is reason for Muslims' plight",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+          "title": "Greater white-fronted goose breeding in the Arctic makes a rare touchdown in a Tiruppur lake",
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/greater-white-fronted-goose-breeding-in-the-arctic-makes-a-rare-touchdown-in-a-tiruppur-lake/article71765219.ece"
         }
       ],
       "country": "India"
@@ -193,16 +193,16 @@
       "site": "https://agenciabrasil.ebc.com.br/en",
       "headlines": [
         {
+          "title": "Ticket sales open for FIFA Women’s World Cup in Brazil",
+          "url": "https://agenciabrasil.ebc.com.br/en/esportes/noticia/2026-12/ticket-sales-open-fifa-womens-world-cup-brazil"
+        },
+        {
+          "title": "Alckmin to head Ministry of Public Security",
+          "url": "https://agenciabrasil.ebc.com.br/en/politica/noticia/2026-12/alckmin-head-ministry-public-security"
+        },
+        {
           "title": "Biome restoration in Brazil more than triples in five years",
           "url": "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/biome-restoration-brazil-more-triples-five-years"
-        },
-        {
-          "title": "Documentary “The Project” denounces European colonialism",
-          "url": "https://agenciabrasil.ebc.com.br/en/cultura/noticia/2026-11/documentary-project-denounces-european-colonialism"
-        },
-        {
-          "title": "Life expectancy for women in Brazil exceeds 80 years",
-          "url": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2026-11/life-expectancy-women-brazil-exceeds-80-years"
         }
       ],
       "country": "Brazil"
@@ -213,11 +213,11 @@
       "name": "Judging Freedom",
       "slug": "judging-freedom",
       "video": {
-        "id": "OasotYMD_TQ",
-        "title": "The CIA Is Out of Control: Judge Napolitano",
-        "url": "https://www.youtube.com/watch?v=OasotYMD_TQ",
-        "date": "2026-11-30T16:45:23+00:00",
-        "description": "Books from Judge Napolitano:\n\nFreedom’s Anchor: An Introduction to Natural Law Jurisprudence in American Constitutional History\nhttps://amzn.to/4kDJa6L\n\nLies the Government Told You: Myth, Power, and Deception in American History\nhttps://amzn.to/4kLdexv\n\nIt Is Dangerous to Be Right When the Government Is Wrong: The Case for Personal Freedom \nhttps://amzn.to/43DcBPG\n\nThe Constitution in Exile: How the Federal Government Has Seized Power by Rewriting the Supreme Law of the Land\nhttps://amzn.to/3ZGxGaz\n\nA Nation of Sheep\nhttps://amzn.to/4jt2jqV\n\nThe Freedom Answer Book: How the Government Is Taking Away Your Constitutional Freedoms (Answer Book Series)\nhttps://amzn.to/4dCGWlT\n\nNapolitano 3 in 1: Constitutional Chaos, The Constitution in Exile, and A Nation of Sheep\nhttps://amzn.to/43HDnq3\n\nDred Scott's Revenge: A Legal History of Race and Freedom in America\nhttps://amzn.to/3SVP5Iq\n\nSuicide Pact: The Radical Expansion of Presidential Powers and the Lethal Threat to American Liberty\nhttps://amzn.to/4jiGY3r\n\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCDkEYb-TXJVWLvOokshtlsw/join"
+        "id": "t8oXQyEGb1Y",
+        "title": "Matt Hoh : Is the US Navy Sinking Iranian Vessels?",
+        "url": "https://www.youtube.com/watch?v=t8oXQyEGb1Y",
+        "date": "2026-11-30T23:07:07+00:00",
+        "description": "Matt Hoh  :  Is the US Navy Sinking Iranian Vessels?"
       }
     },
     {
@@ -225,7 +225,7 @@
       "slug": "double-down-news",
       "video": {
         "id": "YzOHAARIeyI",
-        "title": "\"BRIBED OR BLACKMAILED\": Norman Finkelstein NAMES Who Israel Compromised",
+        "title": "THE INTERVIEW THEY WANT TO BAN: Norman Finkelstein Doesn't Hold Back",
         "url": "https://www.youtube.com/watch?v=YzOHAARIeyI",
         "date": "2026-11-29T15:00:01+00:00",
         "description": "Political scientist and author Professor Norman Finkelstein joins Double Down News to discuss his book, Gaza’s Gravediggers: An Inquiry into Corruption in High Places, the humanitarian crisis in the Middle East, and the shifting landscape of US foreign policy and domestic politics.\n\nIn this wide-ranging conversation, Finkelstein examines the findings of his latest forensic investigation into international institutions—including the International Court of Justice (ICJ) and the United Nations—questioning the behind-the-scenes conduct of some of their highest-ranking judges and officials.\n\nHe also breaks down the current state of free speech across American universities and electoral politics, the role of campaign finance and lobbying in Washington, US-Iran tensions, and why he believes certain mainstream commentators are pushing foreign policy narratives too far.\n\n📚 Norman Finkelstein's new book 'Gaza Gravediggers: An Inquiry into Corruption in High Places' is out now: https://orbooks.com/catalog/gazas-gravediggers/\n\nSupport independent journalism that holds power to account:\n🌍 Join Patreon: https://patreon.com/doubledownnews\n🤝 Become a Monthly Supporter: https://doubledown.news/support\n⚡ Make a One-Off Donation: https://doubledown.news/donate\n🅿️ Support via PayPal: https://doubledown.news/paypal\n\nChapters:\n00:00 Introduction\n02:00 The Humanitarian Crisis & Reconstruction Outlook\n05:40 Inside Gaza’s Gravediggers: Investigating the UN & ICJ\n10:20 Historical Context & The Events of October 7\n12:05 Political Feasibility, BDS & Shifting Public Opinion\n19:30 Campus Speech vs. Electoral Politics in the US\n24:45 Critiquing US Foreign Policy & Media Narratives\n28:05 Washington, Donald Trump & Tensions with Iran\n35:15 Tucker Carlson, Populism & Political Consistency\n36:35 Campaign Finance, Legacy Media & The Future of the Region"
@@ -235,11 +235,11 @@
       "name": "Glenn Diesen",
       "slug": "glenn-diesen",
       "video": {
-        "id": "CQv8Dxb8r8I",
-        "title": "Paul Robinson: Russian Conservatism & the Role of Ideology",
-        "url": "https://www.youtube.com/watch?v=CQv8Dxb8r8I",
-        "date": "2026-11-30T12:00:11+00:00",
-        "description": "Paul Robinson, a professor at the University of Ottawa, who specializes in Russian and Soviet history, Russian political thought, international security, military history, and also defense policy.\n\nFollow Prof. Glenn Diesen: \nSubstack: https://glenndiesen.substack.com/ \nX/Twitter: https://x.com/Glenn_Diesen\nPatreon: https://www.patreon.com/glenndiesen \n\nSupport the research by Prof. Glenn Diesen: \nPayPal: https://www.paypal.com/paypalme/glenndiesen\nBuy me a Coffee: buymeacoffee.com/gdieseng\nGo Fund Me: https://gofund.me/09ea012f\n\n00:00 Understanding Russian Conservatism\n03:20 The Unique Nature of Russian Conservatism\n08:12 Origins of Russian Conservatism\n11:27 The Role of the Orthodox Church\n15:37 Modernization vs. Westernization\n22:07 Putin and Russian Conservatism\n29:38 Geopolitical Shifts and Conservatism"
+        "id": "ajcYTXQHi3Y",
+        "title": "Ryan Perkins: The West Is Going to War to Prevent Economic Collapse",
+        "url": "https://www.youtube.com/watch?v=ajcYTXQHi3Y",
+        "date": "2026-12-01T13:00:26+00:00",
+        "description": "Ryan Perkins is a British writer and political-economic analyst who has worked in China the past 20 years. Follow his sucbstack: https://substack.com/@ryanperkins\n\nFollow Prof. Glenn Diesen: \nSubstack: https://glenndiesen.substack.com/ \nX/Twitter: https://x.com/Glenn_Diesen\nPatreon: https://www.patreon.com/glenndiesen \nGlenn Diesen clip channel: https://www.youtube.com/@Prof.GlennDiesenClips\n\nSupport the research by Prof. Glenn Diesen: \nPayPal: https://www.paypal.com/paypalme/glenndiesen\nBuy me a Coffee: buymeacoffee.com/gdieseng\nGo Fund Me: https://gofund.me/09ea012f\n\nBooks by Prof. Glenn Diesen: \nhttps://www.amazon.com/stores/author/B09FPQ4MDL\n\n00:00 Introduction to Financialization and Crisis\n01:05 The Inevitability of Collapse\n05:30 Understanding Financialization vs Material Economy\n12:08 The Neoliberal Revolution and Its Consequences\n18:50 The Great Reprieve and Its Illusions\n24:29 The Age of Conflict and US Foreign Policy\n32:44 China's Alternative Economic Model\n42:23 Final Thoughts on the Future of Capitalism"
       }
     },
     {
@@ -256,32 +256,36 @@
     {
       "name": "The Grayzone",
       "slug": "the-grayzone",
-      "video": null
+      "video": {
+        "id": "gk16XmL2y8U",
+        "title": "The Dems who don't want the war to end - Max Blumenthal on Judging Freedom",
+        "url": "https://www.youtube.com/watch?v=gk16XmL2y8U",
+        "date": "2026-11-25T18:38:19+00:00",
+        "description": "||| The Grayzone |||\n\nFind more reporting at https://thegrayzone.com\n\nSupport our original journalism at Patreon: https://patreon.com/grayzone\n\nFacebook: https://facebook.com/thegrayzone\nTwitter: https://twitter.com/thegrayzonenews\nInstagram: https://instagram.com/thegrayzonenews\nMinds: https://minds.com/thegrayzone\nMastodon: https://mastodon.social/@thegrayzone\n\n#TheGrayzone"
+      }
     },
     {
       "name": "Tucker Carlson",
       "slug": "tucker-carlson",
       "video": {
-        "id": "kahi_Drg-ks",
-        "title": "Epstein's Brother: Jeff Had Dirt on Trump",
-        "url": "https://www.youtube.com/watch?v=kahi_Drg-ks",
-        "date": "2026-11-27T22:00:36+00:00",
-        "description": "Watch more here: https://www.youtube.com/@TuckerCarlson/featured"
+        "id": "6HklKJT90bk",
+        "title": "Our Most Compelling Interview of 2026: Dylan Ratigan on How to Save America",
+        "url": "https://www.youtube.com/watch?v=6HklKJT90bk",
+        "date": "2026-11-30T18:00:03+00:00",
+        "description": "Once you hear Dylan Ratigan’s diagnosis of the American political system, you’ll understand why he was driven out of cable news. This is one of the smartest, most compelling interviews we’ve done this year.\n\nDylan Ratigan is a journalist, author, and former host of MSNBC’s The Dylan Ratigan Show. He created and hosted CNBC’s Fast Money and served as a global managing editor at Bloomberg. The New York Times bestselling author of Greedy Bastards, he now writes about human agency in an era of concentrated power, broken government, and artificial intelligence at DylanRatigan.substack.com. Learn more at:\nDylanRatigan.com\n\nPaid partnerships with:\n\nAngel Studios: Join the Angel Guild & watch The Brink of War at http://angel.com/TC\n\nAmerican Financing: NMLS 182334, nmlsconsumeraccess.org. Average savings based on borrowers who save over $199.99. Call 800-685-5696 or visit http://www.AmericanFinancing.net/Tucker.\n\nReminisce Angus Ranch: Holiday stocking stuffers are here! Shop now at Remangus.com\n\n@HallowApp for prayer, get 3 months free at https://Hallow.com/Tucker\n\nTCN: Limited time offer: Get 25% off your purchase code 'CYBER25' at https://tcnmerch.com\n\n#TuckerCarlson #financialcrisis #America #BarackObama #educationsystem #GenZ #billionaire #banks #TV #GDP #government #DOGE #news #politics #podcast\n\nChapters:\n0:00 The One Thing Ratigan Said That Ended His TV Career\n11:45 What Happened to DOGE?\n13:29 Why Hasn’t the Government Been Audited?\n15:50 The Reaction to Ratigan’s Viral Moment\n23:39 Is GDP the Best Measurement?\n32:00 The Spiritual Void in America\n35:03 Why Ratigan Was So Skeptical of Barack Obama\n45:12 The 2008 Financial Crisis\n53:28 Why Have None of These Banks Been Punished?\n1:02:08 The Destructive Way the Education System Is Designed\n1:03:56 How the Financial System Is Blackmailing America\n1:06:05 What Should Have Happened in 2008\n1:09:57 Who Benefits From Inflation?\n1:18:21 Does the US Have an Advantage Over Other Countries?\n1:20:46 What Would Happen if the US Government Were Audited?\n1:27:01 Why Gen Z and a Spiritual Reset Could Save America\n1:38:44 How Will This Play Out for the US?\n1:45:17 Bunkers, Billionaires, and Illusion"
       }
     },
     {
       "name": "George Galloway",
       "slug": "george-galloway",
       "video": {
-        "id": "8sbpQyfjHiI",
-        "title": "BREAKING: The Trojan Horse gambit",
-        "url": "https://www.youtube.com/watch?v=8sbpQyfjHiI",
-        "date": "2026-11-30T14:00:06+00:00",
-        "description": "How the CIA funded the overthrow of governments + Trillion dollar USAID cash washed through NGOs to foment regime change + And The Strange Death of Western Liberty, all you need to know about the loss of freedoms\n\nWatch #MOATS Live every Sunday & Wednesday 7PM London Time\n\nFollow @moatstv 608 #CIA #USAID #regimechange #Spain"
+        "id": "XfnuabMl404",
+        "title": "INTERVIEW: We've seen nothing but escalation",
+        "url": "https://www.youtube.com/watch?v=XfnuabMl404",
+        "date": "2026-11-30T22:38:43+00:00",
+        "description": "Like always, Trump basks in the spotlights, cosying up to Putin and Xi, but when the cameras are off he continues the Russia war through Ukraine, ups sanctions and replicates the ways of his predecessors, says Jackson Hinkle\n\nWatch #MOATS Live every Sunday & Wednesday 7PM London Time\n\nFollow @moatstv 608 X @jacksonhinkle #Trump #Ukraine #Putin #Xi"
       }
     }
   ],
-  "errors": [
-    "The Grayzone: The read operation timed out"
-  ]
+  "errors": []
 }
