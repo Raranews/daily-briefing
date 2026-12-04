@@ -1,21 +1,21 @@
 {
-  "fetched": "2026-12-03T13:39:53+00:00",
+  "fetched": "2026-12-04T14:33:03+00:00",
   "western": [
     {
       "name": "BBC News",
       "site": "https://www.bbc.com/news",
       "headlines": [
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+          "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo"
         },
         {
-          "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
-          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+          "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
         },
         {
-          "title": "Duke and Duchess of Sussex denied extra police protection",
-          "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo"
+          "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o"
         }
       ]
     },
@@ -24,16 +24,16 @@
       "site": "https://www.cnn.com",
       "headlines": [
         {
-          "title": "Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims",
-          "url": "https://www.cnn.com/2026/12/03/europe/vatican-sex-abuse-leo-teresa-intl"
+          "title": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah",
+          "url": "https://www.cnn.com/2026/12/04/middleeast/anti-government-protesters-lebanon-intl"
         },
         {
-          "title": "‘True believer’: Miller’s rise is emboldening RFK Jr. and his MAHA agenda",
-          "url": "https://www.cnn.com/2026/12/03/politics/rfk-kennedy-maha-miller"
+          "title": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’",
+          "url": "https://www.cnn.com/2026/12/04/business/venezuelan-oil-trump-investigation"
         },
         {
-          "title": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-          "url": "https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl"
+          "title": "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market",
+          "url": "https://www.cnn.com/2026/12/04/economy/us-jobs-report-november"
         }
       ]
     },
@@ -42,16 +42,16 @@
       "site": "https://www.theguardian.com/international",
       "headlines": [
         {
-          "title": "Boss of Great Britain’s grid operator resigns amid concern over power blackouts",
-          "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts"
+          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
         },
         {
-          "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety"
+          "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+          "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation"
         },
         {
-          "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election"
+          "title": "It’s the powerful body that runs LA – and black representation is at its lowest since 1963",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "site": "https://www.foxnews.com",
       "headlines": [
         {
-          "title": "Trump doubles down on Hegseth support, denies searching for replacement",
-          "url": "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement"
+          "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
+          "url": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction"
         },
         {
-          "title": "Top Republicans to campaign for US House candidate running in Louisiana",
-          "url": "https://www.foxnews.com/politics/top-republicans-campaign-us-house-candidate-running-louisiana"
+          "title": "FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case",
+          "url": "https://www.foxnews.com/politics/fbi-most-wanted-fraudster-brought-back-us-fleeing-142m-medicare-fraud-case"
         },
         {
-          "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
-          "url": "https://www.foxnews.com/politics/live-chat-nvidias-jensen-huang-testifies-public-senate-hearing"
+          "title": "Tired of 'slop bowls'? Lunch spots are branching out to win you back",
+          "url": "https://www.foxnews.com/food-drink/tired-slop-bowls-lunch-spots-branching-out-win-you-back"
         }
       ]
     },
@@ -78,16 +78,16 @@
       "site": "https://www.dw.com/en",
       "headlines": [
         {
-          "title": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
-          "url": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944"
+          "title": "Why more Sri Lankans choose Germany for vocational training",
+          "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340"
         },
         {
-          "title": "Record-breaking El Nino to last through March 2027",
-          "url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028"
+          "title": "Chess reinvents itself — but at what cost?",
+          "url": "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613"
         },
         {
-          "title": "Gündogan, Götze and Özil lead push for player voice at FIFA",
-          "url": "https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172"
+          "title": "Looking at Afghanistan's failed 'Bonn Agreement' 25 years later",
+          "url": "https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222"
         }
       ]
     }
@@ -96,7 +96,20 @@
     {
       "name": "TASS",
       "site": "https://tass.com",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Macron-Burnham leak could weaken Paris, London's leverage in Ukraine talks — expert",
+          "url": "https://tass.com/world/2229793"
+        },
+        {
+          "title": "Ukrainian attacks on Kherson Region kill 10, injure 35 over week",
+          "url": "https://tass.com/politics/2229787"
+        },
+        {
+          "title": "Participants in Paris conference commit to further crack down on 'shadow fleet'",
+          "url": "https://tass.com/world/2229783"
+        }
+      ],
       "country": "Russia"
     },
     {
@@ -104,16 +117,16 @@
       "site": "https://www.rt.com",
       "headlines": [
         {
-          "title": "Macron-Burnham call reveals Europe’s preparations for nuclear war with Russia – Kremlin",
-          "url": "https://rt-english.com/news/649649-macron-burnham-nuclear-peskov/"
+          "title": "Macron’s nuclear slip-up: What the alleged leaked call really reveals",
+          "url": "https://rt-english.com/news/649698-macron-leaked-call-nuclear/"
         },
         {
-          "title": "Why Pakistan wants to redraw its provincial boundaries",
-          "url": "https://rt-english.com/news/649638-pakistan-provincial-boundaries-reorganization/"
+          "title": "UK grid CEO steps down over blackout risk claims",
+          "url": "https://rt-english.com/news/649693-uk-grid-resigns-blackout-risk/"
         },
         {
-          "title": "Apple Watch’s new eavesdropping features fuel mass surveillance fears",
-          "url": "https://rt-english.com/news/649641-apple-watch-eavesdropping-mass-surveillance/"
+          "title": "Nvidia’s Huang had US nuclear clearance during Chinese ‘spy’ affair – CNN",
+          "url": "https://rt-english.com/news/649689-nvidia-huang-us-nuclear-clearance-chinese-affair/"
         }
       ],
       "country": "Russia"
@@ -123,16 +136,16 @@
       "site": "https://www.presstv.co.uk",
       "headlines": [
         {
-          "title": "Adviser: Iran pursues geo-economic convergence, remains ‘impervious’ to sanctions",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/03/782229/irans-geography-makes-it-naturally-resistant-to-sanctions-leaders-advisor"
+          "title": "Pezeshkian to ECO summit: Iranian nation cannot be broken by force",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/04/782315/pezeshkian-to-eco-summit-iranian-nation-cannot-be-broken-by-force"
         },
         {
-          "title": "IRGC Navy: Oil tanker suffers blast after hitting sea mine east of Strait of Hormuz",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/03/782221/rs-irgc-navy-oil-tanker-suffers-blast-after-hitting-sea-mine-east-of-strait-of-hormuz"
+          "title": "Pezeshkian: Iran-Iraq unity will thwart US plans to sow division",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/04/782313/pezeshkian-iran-iraq-unity-solidarity-will-thwart-us-plans-to-sow-division"
         },
         {
-          "title": "Iran, Russia agree to finalize cooperation deal on passive defense: Official",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/03/782219/iran-russia-agree-to-finalize-cooperation-deal-on-passive-defense-official"
+          "title": "IRGC spokesman: ECO summit proves Iran not blockaded while Strait of Hormuz still closed",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/04/782309/irgc-spokesman-eco-summit-proves-iran-not-blockaded-while-strait-of-hormuz-still-closed"
         }
       ],
       "country": "Iran"
@@ -142,16 +155,16 @@
       "site": "https://www.cgtn.com",
       "headlines": [
         {
-          "title": "Global temperature 2 C above preindustrial era for 1st time in Nov",
-          "url": "https://news.cgtn.com/news/2026-12-03/Global-temperature-2-C-above-preindustrial-era-for-1st-time-in-Nov-1Sz7wrq6I00/p.html"
+          "title": "Nvidia CEO stresses company's full compliance with US policy",
+          "url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/p.html"
         },
         {
-          "title": "Iran threatens regional energy sites if its facilities are attacked",
-          "url": "https://news.cgtn.com/news/2026-12-03/Iran-threatens-regional-energy-sites-if-its-facilities-are-attacked-1Sz7zm0XOU0/p.html"
+          "title": "Canada launches net-zero action agenda",
+          "url": "https://news.cgtn.com/news/2026-12-04/Canada-launches-net-zero-action-agenda-1SAP5Hnmnao/p.html"
         },
         {
-          "title": "Rubio warns of Ukraine conflict spillover with 'unimaginable' dangers",
-          "url": "https://news.cgtn.com/news/2026-12-03/Rubio-warns-of-Ukraine-conflict-spillover-with-unimaginable-dangers-1Sz6tlJi6oU/p.html"
+          "title": "UN chief urges global action to address threats to maritime shipping",
+          "url": "https://news.cgtn.com/news/2026-12-04/UN-chief-urges-global-action-to-address-threats-to-maritime-shipping-1SAPAf1ptni/p.html"
         }
       ],
       "country": "China"
@@ -161,16 +174,16 @@
       "site": "https://www.thehindu.com",
       "headlines": [
         {
-          "title": "TG RERA launches Quarterly Progress Report module",
-          "url": "https://www.thehindu.com/news/national/telangana/tg-rera-launches-quarterly-progress-report-module/article71773176.ece"
+          "title": "Government employees stage protest over 4.5 lakh vacancies, pension scheme in Chennai",
+          "url": "https://www.thehindu.com/news/cities/chennai/government-employees-stage-protest-over-45-lakh-vacancies-pension-scheme-in-chennai/article71777008.ece"
         },
         {
-          "title": "​Yadgir district wins national award for HIV control",
-          "url": "https://www.thehindu.com/news/national/karnataka/yadgir-district-wins-national-award-for-hiv-control/article71769403.ece"
+          "title": "Karnataka government has reimbursed ₹16,000 crore, owes ₹5,800 crore towards Shakti scheme: Minister",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-has-reimbursed-16000-crore-owes-5800-crore-towards-shakti-scheme-minister/article71777569.ece"
         },
         {
-          "title": "Neurological recovery possible despite loss of monitoring signals during surgery, finds study",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/neurological-recovery-possible-despite-complete-loss-of-monitoring-signals-during-surgery-finds-study/article71772663.ece"
+          "title": "Solapur Division holds 57th railway users’ consultative committee meeting",
+          "url": "https://www.thehindu.com/news/national/karnataka/solapur-division-holds-57th-railway-users-consultative-committee-meeting/article71777043.ece"
         }
       ],
       "country": "India"
@@ -178,7 +191,20 @@
     {
       "name": "Agência Brasil",
       "site": "https://agenciabrasil.ebc.com.br/en",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Cybercrime costs Brazil’s economy up to BRL 57.8B",
+          "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/cybercrime-costs-brazils-economy-brl-578b"
+        },
+        {
+          "title": "President Lula attends 69th Mercosur Summit in Uruguay",
+          "url": "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-12/president-lula-attends-69th-mercosur-summit-montevideo"
+        },
+        {
+          "title": "Brazil’s Yaokwa indigenous ritual named Cultural Heritage",
+          "url": "https://agenciabrasil.ebc.com.br/en/cultura/noticia/2026-12/brazils-yaokwa-indigenous-ritual-named-cultural-heritage"
+        }
+      ],
       "country": "Brazil"
     }
   ],
@@ -187,11 +213,11 @@
       "name": "Judging Freedom",
       "slug": "judging-freedom",
       "video": {
-        "id": "01luWrvl2SA",
-        "title": "Prof. Mohammad Marandi : What Will Be Iran’s Next Move?",
-        "url": "https://www.youtube.com/watch?v=01luWrvl2SA",
-        "date": "2026-12-03T14:02:02+00:00",
-        "description": "Prof. Mohammad Marandi  :  What Will Be Iran’s Next Move?"
+        "id": "dxQddzlb738",
+        "title": "The Truth About the Iran Blockade: Why It Isn't Working",
+        "url": "https://www.youtube.com/watch?v=dxQddzlb738",
+        "date": "2026-12-04T14:15:29+00:00",
+        "description": "Books from Judge Napolitano:\n\nFreedom’s Anchor: An Introduction to Natural Law Jurisprudence in American Constitutional History\nhttps://amzn.to/4kDJa6L\n\nLies the Government Told You: Myth, Power, and Deception in American History\nhttps://amzn.to/4kLdexv\n\nIt Is Dangerous to Be Right When the Government Is Wrong: The Case for Personal Freedom \nhttps://amzn.to/43DcBPG\n\nThe Constitution in Exile: How the Federal Government Has Seized Power by Rewriting the Supreme Law of the Land\nhttps://amzn.to/3ZGxGaz\n\nA Nation of Sheep\nhttps://amzn.to/4jt2jqV\n\nThe Freedom Answer Book: How the Government Is Taking Away Your Constitutional Freedoms (Answer Book Series)\nhttps://amzn.to/4dCGWlT\n\nNapolitano 3 in 1: Constitutional Chaos, The Constitution in Exile, and A Nation of Sheep\nhttps://amzn.to/43HDnq3\n\nDred Scott's Revenge: A Legal History of Race and Freedom in America\nhttps://amzn.to/3SVP5Iq\n\nSuicide Pact: The Radical Expansion of Presidential Powers and the Lethal Threat to American Liberty\nhttps://amzn.to/4jiGY3r\n\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCDkEYb-TXJVWLvOokshtlsw/join"
       }
     },
     {
@@ -209,22 +235,22 @@
       "name": "Glenn Diesen",
       "slug": "glenn-diesen",
       "video": {
-        "id": "0snOV-TNens",
-        "title": "Regional Stability: The Key to Ending the War",
-        "url": "https://www.youtube.com/watch?v=0snOV-TNens",
-        "date": "2026-12-03T13:23:57+00:00",
-        "description": "▶️ FULL INTERVIEW: https://youtu.be/7yF-r-h1YKk\n\n#Geopolitics #GlennDiesen #YouTubeShorts"
+        "id": "vne2TaxnZOM",
+        "title": "George Beebe:NATO-Russia Escalation – Threats of Nuclear War?",
+        "url": "https://www.youtube.com/watch?v=vne2TaxnZOM",
+        "date": "2026-12-04T13:00:40+00:00",
+        "description": "George Beebe is the former CIA Director for Russia Analysis and currently Director of Grand Strategy at the Quincy Institute. \n\nFollow Prof. Glenn Diesen: \nSubstack: https://glenndiesen.substack.com/ \nX/Twitter: https://x.com/Glenn_Diesen\nPatreon: https://www.patreon.com/glenndiesen \n\nSupport the research by Prof. Glenn Diesen: \nPayPal: https://www.paypal.com/paypalme/glenndiesen\nBuy me a Coffee: buymeacoffee.com/gdieseng\nGo Fund Me: https://gofund.me/09ea012f\nBuy Diesen merchandise: https://diesen-shop.fourthwall.com/en-nok \n\nBooks by Prof. Glenn Diesen:  \nhttps://www.amazon.com/stores/author/B09FPQ4MDL"
       }
     },
     {
       "name": "Chris Hedges",
       "slug": "chris-hedges",
       "video": {
-        "id": "cD1elDKvJHY",
-        "title": "Criminalizing Support for Palestine (w/ Fergie Chambers) | TCHR",
-        "url": "https://www.youtube.com/watch?v=cD1elDKvJHY",
-        "date": "2026-11-25T23:10:48+00:00",
-        "description": "Fergie Chambers speaks out about being targeted by the United States for supporting humanitarian organizations in Palestine and the high cost of fulfilling our obligation to oppose genocide.\n\nSupport my independent journalism at Substack: https://chrishedges.substack.com/\n\nFollow The Chris Hedges Report on social media: https://linktr.ee/chrishedges"
+        "id": "82g2BOZYGC8",
+        "title": "A Jewish History of Anti-Zionism (w/ Benjamin Moser) | TCHR",
+        "url": "https://www.youtube.com/watch?v=82g2BOZYGC8",
+        "date": "2026-12-03T21:12:19+00:00",
+        "description": "Benjamin Moser’s new book details the history of Jewish anti-Zionism, and explicates how Zionism is an anti-Jewish, extremist secular movement. \n\nSupport my independent journalism at Substack: https://chrishedges.substack.com/\n\nFollow The Chris Hedges Report on social media: https://linktr.ee/chrishedges"
       }
     },
     {
@@ -232,10 +258,10 @@
       "slug": "the-grayzone",
       "video": {
         "id": "yZ7Nz1Jn33k",
-        "title": "“The darkest elections”: Ecuador’s opposition confronts Noboa & the Donroe Doctrine",
+        "title": "“The Darkest Elections”: Ecuador’s Opposition Challenges Noboa",
         "url": "https://www.youtube.com/watch?v=yZ7Nz1Jn33k",
         "date": "2026-12-02T21:44:17+00:00",
-        "description": "Ecuador’s local elections have delivered a significant setback to President Daniel Noboa, one of Donald Trump’s closest allies in Latin America. Despite the exclusion of the country’s largest opposition movement from the ballot under its own banner, Noboa’s party trailed in nearly nine out of ten mayoral races.\n\nIn Guayaquil, conflicting vote counts, power outages at opposition campaign headquarters and police repression of demonstrators demanding a recount have fueled allegations of electoral manipulation.\n\nThe Grayzone’s Oscar León interviewed opposition mayoral candidate Fiorella Ycaza, wife of imprisoned mayor Aquiles Álvarez, who exposes the political persecution, alleged judicial interference and intimidation of opposition candidates under Noboa’s administration.\n\nAs Washington reasserts its dominance over Latin America through Trump’s so-called “Donroe Doctrine,” Ecuador offers a disturbing look at the erosion of democratic institutions under a US-backed government.\n\n||| The Grayzone |||\n\n#Ecuador #DanielNoboa #DonaldTrump #Guayaquil #TheGrayzone #LatinAmerica #DonroeDoctrine #democracyatrisk \n\nFind more reporting at https://thegrayzone.com\n\nSupport our original journalism at Patreon: https://patreon.com/grayzone\n\nFacebook: https://facebook.com/thegrayzone\nTwitter: https://twitter.com/thegrayzonenews\nInstagram: https://instagram.com/thegrayzonenews\nMinds: https://minds.com/thegrayzone\nMastodon: https://mastodon.social/@thegrayzone\n\n#TheGrayzone"
+        "description": "EN CASTELLANO https://youtu.be/Xo2OGLNpPKM\nEcuador’s local elections have delivered a significant setback to President Daniel Noboa, one of Donald Trump’s closest allies in Latin America. Despite the exclusion of the country’s largest opposition movement from the ballot under its own banner, Noboa’s party trailed in nearly nine out of ten mayoral races.\n\nIn Guayaquil, conflicting vote counts, power outages at opposition campaign headquarters and police repression of demonstrators demanding a recount have fueled allegations of electoral manipulation.\n\nThe Grayzone’s Oscar León interviewed opposition mayoral candidate Fiorella Ycaza, wife of imprisoned mayor Aquiles Álvarez, who exposes the political persecution, alleged judicial interference and intimidation of opposition candidates under Noboa’s administration.\n\nAs Washington reasserts its dominance over Latin America through Trump’s so-called “Donroe Doctrine,” Ecuador offers a disturbing look at the erosion of democratic institutions under a US-backed government.\n\n||| The Grayzone |||\n\n#Ecuador #DanielNoboa #DonaldTrump #Guayaquil #TheGrayzone #LatinAmerica #DonroeDoctrine #democracyatrisk \n\nFind more reporting at https://thegrayzone.com\n\nSupport our original journalism at Patreon: https://patreon.com/grayzone\n\nFacebook: https://facebook.com/thegrayzone\nTwitter: https://twitter.com/thegrayzonenews\nInstagram: https://instagram.com/thegrayzonenews\nMinds: https://minds.com/thegrayzone\nMastodon: https://mastodon.social/@thegrayzone\n\n#TheGrayzone"
       }
     },
     {
@@ -246,23 +272,20 @@
         "title": "BREAKING: Christian Churches Burned in Israeli Terror Attack as American Leaders Sit and Watch",
         "url": "https://www.youtube.com/watch?v=OIGTH63VPMg",
         "date": "2026-12-03T01:29:42+00:00",
-        "description": "Why are Israeli terrorists burning Christian churches? It’s a question worth thinking about.\n\nNadim Khoury is a Palestinian Christian brewer and vintner who co-founded Taybeh Brewing Company in 1994—the first microbrewery in the Middle East—and Taybeh Winery in the West Bank village of Taybeh.\n\nPaid partnerships with:\n\nDefend: Shop the Black Friday/Cyber Monday sale now at https://defendcellcam.com\n\nVulnerable People Project: Stand with Christians in the land where Christianity began, go to SaveWestBankChristians.com\n\nAmerican Financing: NMLS 182334, nmlsconsumeraccess.org. Average savings based on borrowers who save over $199.99. Call 800-685-5696 or visit http://www.AmericanFinancing.net/Tucker.\n\nBattalion Metals: Give a gift that lasts generations: https://battalionmetals.com/tucker\n\n#TuckerCarlson #Gaza #Israel #WestBank #IDF #church #Christians #Christianity #persecutedchurch #terrorism #MarcoRubio #religion #news #politics #podcast"
+        "description": "Why are Israeli terrorists burning Christian churches? It’s a question worth thinking about.\n\nNadim Khoury is a Palestinian Christian brewer and vintner who co-founded Taybeh Brewing Company in 1994—the first microbrewery in the Middle East—and Taybeh Winery in the West Bank village of Taybeh.\n\nPaid partnerships with:\n\nDefend: Shop the Black Friday/Cyber Monday sale now at https://defendcellcam.com\n\nVulnerable People Project: Stand with Christians in the land where Christianity began, go to SaveWestBankChristians.com\n\nAmerican Financing: NMLS 182334, nmlsconsumeraccess.org. Average savings based on borrowers who save over $199.99. Call 800-685-5696 or visit http://www.AmericanFinancing.net/Tucker.\n\nBattalion Metals: Give a gift that lasts generations: https://battalionmetals.com/tucker\n\n#TuckerCarlson #Gaza #Israel #WestBank #IDF #church #Christians #Christianity #persecutedchurch #terrorism #MarcoRubio #religion #news #politics #podcast \n\n0:00 Monologue\n53:35 How Long Has Khoury's Family Been in Tibet?\n57:57 The Israeli Attacks on Christian Churches\n1:01:28 Why Do the Israeli Settlers Hate the People of Tibet?\n1:04:12 Were the Israeli Terrorists Who Burned Down the Church Arrested?\n1:04:56 The IDF's Protection of Israeli Terrorists\n1:05:48 What Happens to the Church Now?\n1:06:30 Have the Christians Persecuted in Tibet Received Any Support From American Evangelicals?\n1:08:01 What Can the US Government Do to Help?\n1:11:06 Does Khoury Plan to Stay in Tibet?\n1:12:51 Why Are American Evangelical Churches Funding the Persecution of Christians in the Middle East?\n1:20:00 Distorting the Bible to Promote Israel's Genocide\n1:29:02 Is the Tide Turning?"
       }
     },
     {
       "name": "George Galloway",
       "slug": "george-galloway",
       "video": {
-        "id": "YKFu_sRta9w",
-        "title": "BREAKING: Billions blown in defence contracts shocker",
-        "url": "https://www.youtube.com/watch?v=YKFu_sRta9w",
-        "date": "2026-12-03T14:00:34+00:00",
-        "description": "You couldn’t make it up: conscientious objector NATO Secretary General Rutte bangs the war drums. England’s Education Secretary thinks Shakespeare wrote novels. Westminster waste and RIP Michael Caine\n\nWatch #MOATS Live every Sunday & Wednesday 7PM London Time\n\nFollow @moatstv 609 #NATO #MarkRutte #Streeting #War"
+        "id": "kK4glJar13U",
+        "title": "It's practically an obligation for Israeli Jews to spit on doors of Christian churches",
+        "url": "https://www.youtube.com/watch?v=kK4glJar13U",
+        "date": "2026-12-04T14:00:35+00:00",
+        "description": "If 'Tommy Robinson' was a real Christian he wouldn't be volunteering to fight for Israel and those spitting on churches and clergy and setting fire to them\n\nWatch #MOATS Live every Sunday & Wednesday 7PM London Time\n\nFollow @moatstv 609 #Christians #Jews #ThePope #TommyRobinson"
       }
     }
   ],
-  "errors": [
-    "TASS: <urlopen error [Errno 54] Connection reset by peer>",
-    "Agência Brasil: The read operation timed out"
-  ]
+  "errors": []
 }
