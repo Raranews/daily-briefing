@@ -1,21 +1,21 @@
 {
-  "fetched": "2026-12-05T15:38:25+00:00",
+  "fetched": "2026-12-06T14:16:22+00:00",
   "western": [
     {
       "name": "BBC News",
       "site": "https://www.bbc.com/news",
       "headlines": [
         {
-          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo"
+          "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o"
         },
         {
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
         },
         {
-          "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo"
+          "title": "Police probe part of Lucy Letby investigation",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
         }
       ]
     },
@@ -24,16 +24,16 @@
       "site": "https://www.cnn.com",
       "headlines": [
         {
-          "title": "Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke",
-          "url": "https://www.cnn.com/2026/12/05/europe/errol-musk-italy-hospital-intl"
+          "title": "Netanyahu rival faces looming deadline to announce new government",
+          "url": "https://www.cnn.com/2026/12/06/middleeast/israel-eisenkot-government-deadline-intl"
         },
         {
-          "title": "Mangione apologizes, says he’s not a hero in letter asking judge for no more than 25-year sentence for CEO killing",
-          "url": "https://www.cnn.com/2026/12/05/us/luigi-mangione-court-sentence-letter"
+          "title": "In Tehran, a semblance of normality masks the toll of war",
+          "url": "https://www.cnn.com/2026/12/06/middleeast/tehran-war-us-daily-life-intl"
         },
         {
-          "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech",
-          "url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl"
+          "title": "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case",
+          "url": "https://www.cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline"
         }
       ]
     },
@@ -42,16 +42,16 @@
       "site": "https://www.theguardian.com/international",
       "headlines": [
         {
-          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+          "title": "Australia lags behind Asian trading partners in electrification, report finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
         },
         {
-          "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-          "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece"
+          "title": "RFK Jr loyalist as acting FDA chief is ‘bad sign’ for political meddling, experts say",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha"
         },
         {
-          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+          "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "site": "https://www.foxnews.com",
       "headlines": [
         {
-          "title": "Fall detection robot could help seniors living alone",
-          "url": "https://www.foxnews.com/tech/fall-detection-robot-help-seniors-living-alone"
+          "title": "US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz",
+          "url": "https://www.foxnews.com/us/us-air-force-investigating-f16-pilot-shot-down-friendly-fire-strait-hormuz"
         },
         {
-          "title": "California honeymooners stranded overseas for weeks after airline bars husband from flight home",
-          "url": "https://www.foxnews.com/travel/california-honeymooners-stranded-overseas-weeks-after-airline-bars-husband-from-flight-home"
+          "title": "Murdered Florida teen ID'd decades after mom's desperate plea – now police hunt for 2 men who may have answers",
+          "url": "https://www.foxnews.com/us/murdered-florida-teen-identified-decades-after-moms-desperate-plea-police-hunt-2-men-may-have-answers"
         },
         {
-          "title": "Erika Kirk says TPUSA will fulfill Charlie Kirk's vision for campus he called 'Universal Studios of the right'",
-          "url": "https://www.foxnews.com/media/erika-kirk-says-tpusa-fulfill-charlie-kirks-vision-campus-called-universal-studios-right"
+          "title": "Connecticut allows Nativity scene at state Capitol following First Amendment challenge",
+          "url": "https://www.foxnews.com/media/connecticut-allows-nativity-scene-state-capitol-following-first-amendment-challenge"
         }
       ]
     },
@@ -78,16 +78,16 @@
       "site": "https://www.dw.com/en",
       "headlines": [
         {
-          "title": "Armenia's draft equality law leaves queer citizens skeptical",
-          "url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231"
+          "title": "Huge car bomb exploded near Pakistani copper mine, officials say",
+          "url": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476"
         },
         {
-          "title": "'Act now' on AI weapons threat, warns UK spy chief",
-          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332"
+          "title": "German car industry lags in international comparison",
+          "url": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383"
         },
         {
-          "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
-          "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246"
+          "title": "Search resumes for missing MH370 plane, families say",
+          "url": "https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713"
         }
       ]
     }
@@ -98,16 +98,16 @@
       "site": "https://tass.com",
       "headlines": [
         {
-          "title": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
-          "url": "https://tass.com/politics/2230131"
+          "title": "High voter turnout, results of State Duma elections demonstrate strength of people — Putin",
+          "url": "https://tass.com/domestic-policy/2230355"
         },
         {
-          "title": "Putin takes part in Leningrad icebreaker launch ceremony",
-          "url": "https://tass.com/politics/2230111"
+          "title": "Ukrainian army loses Puma armored vehicle in 24 hours — Russian Defense Ministry",
+          "url": "https://tass.com/defense/2230339"
         },
         {
-          "title": "Putin working in St. Petersburg today — Kremlin",
-          "url": "https://tass.com/politics/2230103"
+          "title": "Russia, Kyrgyzstan to actively develop their bilateral relations — Kremlin",
+          "url": "https://tass.com/politics/2230337"
         }
       ],
       "country": "Russia"
@@ -117,16 +117,16 @@
       "site": "https://www.rt.com",
       "headlines": [
         {
-          "title": "EU+ and US hold talks on Ukraine without joint statement",
-          "url": "https://rt-english.com/news/649719-eu-us-ukraine-kushner/"
+          "title": "Five oil tankers catch fire during covert Hormuz operation – Iran (VIDEO)",
+          "url": "https://rt-english.com/news/649738-five-tankers-fire-hormuz/"
         },
         {
-          "title": "WATCH RT crew caught in crossfire during pro-Hezbollah protests in Beirut",
-          "url": "https://rt-english.com/news/649714-rt-crew-attacked-beirut-protests/"
+          "title": "Dozens more Moroccan spies identified in Spain’s Ceuta day before migrant surge",
+          "url": "https://rt-english.com/news/649748-dozens-moroccan-spies-morocco/"
         },
         {
-          "title": "Moscow sounds alarm over US space weapons tests",
-          "url": "https://rt-english.com/news/649715-us-space-weapons-zakharova/"
+          "title": "British actions contradict MI6 chief’s Russia assurances – Galloway (VIDEO)",
+          "url": "https://rt-english.com/news/649731-galloway-macron-burnham-call-leak/"
         }
       ],
       "country": "Russia"
@@ -136,16 +136,16 @@
       "site": "https://www.presstv.co.uk",
       "headlines": [
         {
-          "title": "Hormuz insecurity direct result of US-Israeli aggression against Iran: FM spox",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/05/782410/hormuz-insecurity-direct-result-of-us-israeli-aggression-on-iran-baghaei"
+          "title": "Ghalibaf reaffirms Iran's support for Hezbollah-Amal alliance in call with Berri",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/06/782482/qalibaf-reaffirms-irans-support-for-hezbollah-amal-alliance-in-call-with-berri"
         },
         {
-          "title": "Iranian judoka Maryam Barbat bags gold at 2026 Si Hui Asian Open",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/05/782404/iranian-judoka-maryam-barbat-bags-gold-at-2026-si-hui-asian-open"
+          "title": "Iran turns Strait of Hormuz into Washington’s biggest dilemma",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/06/782481/the-strait-of-hormuz-and-the-limits-of-american-power"
         },
         {
-          "title": "Araghchi tells Doha Forum: ‘Nobody can tell us not to defend ourselves’",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/05/782407/araghchi-defends-strikes-on-us-bases-says-iran-will-not-be-denied-self-defense"
+          "title": "Iranian short film ‘Little Joker’ wins Award of Merit at Accolade Global Film Competition in US",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/06/782484/iranian-short-film-little-joker-wins-award-of-merit-at-accolade-global-film-competition-in-us"
         }
       ],
       "country": "Iran"
@@ -155,16 +155,16 @@
       "site": "https://www.cgtn.com",
       "headlines": [
         {
-          "title": "Former Trump advisor John Bolton sentenced to six months in prison",
-          "url": "https://news.cgtn.com/news/2026-12-05/Former-Trump-advisor-John-Bolton-sentenced-to-six-months-in-prison-1SCqB7Crdle/p.html"
+          "title": "'It is great to be home': American pickleball players return to China",
+          "url": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html"
         },
         {
-          "title": "Cuban president condemns airspace violation over populated urban areas",
-          "url": "https://news.cgtn.com/news/2026-12-05/Cuban-president-condemns-airspace-violation-over-populated-urban-areas-1SCqeR04VHO/p.html"
+          "title": "Global media experts see Changsha's 'Wow' moments",
+          "url": "https://news.cgtn.com/news/2026-12-06/Global-media-experts-see-Changsha-s-Wow-moments-1SD3bepur72/p.html"
         },
         {
-          "title": "Eisenkot rejects Netanyahu's last-minute unity offer",
-          "url": "https://news.cgtn.com/news/2026-12-05/Eisenkot-rejects-Netanyahu-s-last-minute-unity-offer-1SCod9uk3V6/p.html"
+          "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+          "url": "https://news.cgtn.com/news/2026-12-06/OpenAI-Anthropic-speed-up-efforts-to-prevent-cryptography-attacks-1SEaPQeysjC/p.html"
         }
       ],
       "country": "China"
@@ -174,16 +174,16 @@
       "site": "https://www.thehindu.com",
       "headlines": [
         {
-          "title": "Samiti warns of intensifying agitation if Brahmarakootlu toll plaza is not closed immediately",
-          "url": "https://www.thehindu.com/news/cities/Mangalore/samiti-warns-of-intensifying-agitation-if-brahmarakootlu-toll-plaza-is-not-closed-immediately/article71780237.ece"
+          "title": "A.P. Legislature sessions from Dec. 7; delimitation, women’s quota Bills to be main agenda",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
         },
         {
-          "title": "Andhra in maiden Syed Mushtaq Ali final; electric car for every player if team wins",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-in-maiden-syed-mushtaq-ali-final-electric-car-for-every-player-if-team-wins/article71781322.ece"
+          "title": "Grassroots support growing for JSP: SUDA Chairman",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/grassroots-support-growing-for-jsp-suda-chairman/article71783618.ece"
         },
         {
-          "title": "City gas project to cover nine Kozhikode Corporation wards in first phase of urban rollout",
-          "url": "https://www.thehindu.com/news/national/kerala/city-gas-project-to-cover-nine-kozhikode-corporation-wards-in-first-phase-of-urban-rollout/article71780835.ece"
+          "title": "Algerian journalist sentenced after saying children at risk at mosques",
+          "url": "https://www.thehindu.com/news/international/algerian-journalist-sentenced-after-saying-children-at-risk-at-mosques/article71784120.ece"
         }
       ],
       "country": "India"
@@ -200,10 +200,10 @@
       "name": "Judging Freedom",
       "slug": "judging-freedom",
       "video": {
-        "id": "Ii25NfIg4P0",
-        "title": "Is Netanyahu Dragging the U.S. into World War III?",
-        "url": "https://www.youtube.com/watch?v=Ii25NfIg4P0",
-        "date": "2026-12-05T15:15:26+00:00",
+        "id": "IYQe8z9MCzs",
+        "title": "Netanyahu, Mossad, and the Truth About Middle East Intelligence",
+        "url": "https://www.youtube.com/watch?v=IYQe8z9MCzs",
+        "date": "2026-12-06T13:30:36+00:00",
         "description": "Books from Judge Napolitano:\n\nFreedom’s Anchor: An Introduction to Natural Law Jurisprudence in American Constitutional History\nhttps://amzn.to/4kDJa6L\n\nLies the Government Told You: Myth, Power, and Deception in American History\nhttps://amzn.to/4kLdexv\n\nIt Is Dangerous to Be Right When the Government Is Wrong: The Case for Personal Freedom \nhttps://amzn.to/43DcBPG\n\nThe Constitution in Exile: How the Federal Government Has Seized Power by Rewriting the Supreme Law of the Land\nhttps://amzn.to/3ZGxGaz\n\nA Nation of Sheep\nhttps://amzn.to/4jt2jqV\n\nThe Freedom Answer Book: How the Government Is Taking Away Your Constitutional Freedoms (Answer Book Series)\nhttps://amzn.to/4dCGWlT\n\nNapolitano 3 in 1: Constitutional Chaos, The Constitution in Exile, and A Nation of Sheep\nhttps://amzn.to/43HDnq3\n\nDred Scott's Revenge: A Legal History of Race and Freedom in America\nhttps://amzn.to/3SVP5Iq\n\nSuicide Pact: The Radical Expansion of Presidential Powers and the Lethal Threat to American Liberty\nhttps://amzn.to/4jiGY3r\n\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCDkEYb-TXJVWLvOokshtlsw/join"
       }
     },
@@ -222,11 +222,11 @@
       "name": "Glenn Diesen",
       "slug": "glenn-diesen",
       "video": {
-        "id": "FRntGwEXdnY",
-        "title": "Patrik Baab: Germany Is Sacrificing Democracy to Fight Russia",
-        "url": "https://www.youtube.com/watch?v=FRntGwEXdnY",
-        "date": "2026-12-05T13:00:06+00:00",
-        "description": "Patrik Baab is a German journalist and best-selling author who reported on both sides of the frontline in Ukraine. \n\nFollow Prof. Glenn Diesen: \nSubstack: https://glenndiesen.substack.com/ \nX/Twitter: https://x.com/Glenn_Diesen\nPatreon: https://www.patreon.com/glenndiesen \n\nSupport the research by Prof. Glenn Diesen: \nPayPal: https://www.paypal.com/paypalme/glenndiesen\nBuy me a Coffee: buymeacoffee.com/gdieseng\nGo Fund Me: https://gofund.me/09ea012f\nBuy Diesen merchandise: https://diesen-shop.fourthwall.com/en-nok\n\nBooks by Prof. Glenn Diesen: \nhttps://www.amazon.com/stores/author/B09FPQ4MDL \n\n00:00 Introduction to the Conflict and Germany's Role\n02:20 Germany's Political Landscape and Public Opinion\n05:50 The Transformation of German Democracy\n08:22 Media Control and Censorship in Germany\n10:45 Germany's Military Involvement and Perception\n17:58 Diplomatic Failures and Economic Interests\n32:59 Militarization of Europe and Future Implications\n42:59 The State of Journalism and Public Discourse"
+        "id": "_y9W1HgvFeI",
+        "title": "Marta Havryshko: Post-War Ukraine Will Likely Be Anti-West",
+        "url": "https://www.youtube.com/watch?v=_y9W1HgvFeI",
+        "date": "2026-12-06T12:30:02+00:00",
+        "description": "Marta Havryshko is a Scholar of Holocaust Studies & Ukrainian Nationalism. Dr. Havryshko discusses why Ukraine will likely be 'anti-West' after the war. \n\nFollow Prof. Glenn Diesen: \nSubstack: https://glenndiesen.substack.com/ \nX/Twitter: https://x.com/Glenn_Diesen\nPatreon: https://www.patreon.com/glenndiesen \n\nSupport the research by Prof. Glenn Diesen: \nPayPal: https://www.paypal.com/paypalme/glenndiesen\nBuy me a Coffee: buymeacoffee.com/gdieseng\nGo Fund Me: https://gofund.me/09ea012f\n\nBooks by Prof. Glenn Diesen: \nhttps://www.amazon.com/stores/author/B09FPQ4MDL\n\n00:00 The Current State of Ukraine and Future Prospects\n02:52 Western Influence and Ukrainian Sentiment\n05:53 The Reality of Draft and Military Service in Ukraine\n08:50 Corruption and the Role of Oligarchs\n12:08 Public Perception of NATO and EU\n14:44 Cultural Identity and Nationalism in Ukraine\n17:54 The Impact of War on Ukrainian Society\n21:06 Reconsidering Relationships Post-War\n27:17 The Refugee Crisis and Perceptions of Safety\n29:00 Civilian Impact and Political Purges in Ukraine\n30:52 The Role of NATO and Western Influence\n32:41 Internal Instability and Institutional Collapse\n33:13 Corruption and the Shadow Economy\n39:11 Violence and State Control\n46:25 Militarization of Youth and National Identity\n52:35 Public Sentiment and the Call for Peace"
       }
     },
     {
@@ -244,11 +244,11 @@
       "name": "The Grayzone",
       "slug": "the-grayzone",
       "video": {
-        "id": "Xo2OGLNpPKM",
-        "title": "“Las elecciones más oscuras”: la oposición ecuatoriana desafía a Noboa",
-        "url": "https://www.youtube.com/watch?v=Xo2OGLNpPKM",
-        "date": "2026-12-04T16:40:51+00:00",
-        "description": "ENGLISH CUT AT https://youtu.be/yZ7Nz1Jn33k\nLas elecciones locales en Ecuador han supuesto un revés significativo para el presidente Daniel Noboa, uno de los aliados más cercanos de Donald Trump en América Latina. A pesar de que el principal movimiento opositor del país quedó excluido de la contienda electoral bajo sus propias siglas, el partido de Noboa resultó derrotado en casi nueve de cada diez elecciones a la alcaldía.\n\nEn Guayaquil, la existencia de recuentos de votos contradictorios, los cortes de energía en las sedes de campaña de la oposición y la represión policial contra los manifestantes que exigían un nuevo recuento han alimentado las denuncias de manipulación electoral.\n\nOscar León, de *The Grayzone*, entrevistó a la candidata opositora a la alcaldía Fiorella Ycaza —esposa del alcalde encarcelado Aquiles Álvarez—, quien expone la persecución política, la presunta injerencia judicial y la intimidación contra los candidatos de la oposición bajo la administración de Noboa.\n\nEn un contexto en el que Washington reafirma su dominio sobre América Latina a través de la llamada «Doctrina Donroe» de Trump, el caso de Ecuador ofrece una visión inquietante de la erosión de las instituciones democráticas bajo un gobierno respaldado por Estados Unidos.\n\n||| The Grayzone |||\n\nFind more reporting at https://thegrayzone.com\n\nSupport our original journalism at Patreon: https://patreon.com/grayzone\n\nFacebook: https://facebook.com/thegrayzone\nTwitter: https://twitter.com/thegrayzonenews\nInstagram: https://instagram.com/thegrayzonenews\nMinds: https://minds.com/thegrayzone\nMastodon: https://mastodon.social/@thegrayzone\n\n#TheGrayzone"
+        "id": "Keard2yQC4E",
+        "title": "In Gaza's floods, Trump's one-way 'ceasefire' is exposed",
+        "url": "https://www.youtube.com/watch?v=Keard2yQC4E",
+        "date": "2026-12-05T23:30:34+00:00",
+        "description": "Please support Gaza-based Grayzone contributor Mohamed Elsaife's family here: https://chuffed.org/project/130555-help-get-journalists-family-out-of-gaza\n\nOver one year since the Trump administration declared a ceasefire in Gaza, Israel is continuing its genocidal assault on the besieged strip, killing its residents with missiles and bullets each day, and through deprivation, preventing the reconstruction of homes, as over a million people languish in tents amid freezing winter downpours. \n\nThe Grayzone reports from the Nasser Medical Complex and Al Amal Hospital in Khan Younis, as a Gaza family arrives on November 31st with members who have been wounded and killed in yet another Israeli attack. Among the dead is a two-year-old girl. \n\nIsrael has killed over 1,700 residents of Gaza since the October 2025 ceasefire and wounded over 6,200. The death toll is growing more rapidly by the day, as Israeli attacks accelerate and conditions deteriorate in the winter rains. \n\nOnce the nexus of Gaza's political and cultural life, Gaza City is now in ruins, with homes and sanitation systems shattered. The residents who remain have nothing to protect them from the downpours seen here, and the so-called Board of Peace, administered by Trump's son-in-law Jared Kushner, has done nothing to pressure Israel on the issue of reconstruction. \n\nAfter a December 2 meeting of the so-called Board of Peace inside the Oval Office, with a grand total of zero Palestinians present, Jared Kushner proclaimed, \"Under President Trump's leadership, the war was brought to an end.\" He also claimed that humanitarian supplies have surged.\" \n\nThe residents of Gaza are living proof of Kushner's lies, unless they were killed first by Israel. \n\nCamera by Mohamed Elsaife\nProduced and written by Max Blumenthal\n\n||| The Grayzone |||\n\nFind more reporting at https://thegrayzone.com\n\nSupport our original journalism at Patreon: https://patreon.com/grayzone\n\nFacebook: https://facebook.com/thegrayzone\nTwitter: https://twitter.com/thegrayzonenews\nInstagram: https://instagram.com/thegrayzonenews\nMinds: https://minds.com/thegrayzone\nMastodon: https://mastodon.social/@thegrayzone\n\n#TheGrayzone \n#Gaza #Palestine #Israel #Trump #TheGrayzone #Ceasefire #jaredkushner"
       }
     },
     {
@@ -266,15 +266,15 @@
       "name": "George Galloway",
       "slug": "george-galloway",
       "video": {
-        "id": "aqdbmBQqYak",
-        "title": "Goebbels would be proud",
-        "url": "https://www.youtube.com/watch?v=aqdbmBQqYak",
-        "date": "2026-12-04T17:00:24+00:00",
-        "description": "The overt and racist propaganda war by Western media on Russia, China and North Korea, led by the Economist comparing them to the 1930s fascism of Germany, Italy and Japan. None of the three has invaded any other country. Gayatri reports\n\nWatch #MOATS Live every Sunday & Wednesday 7PM London Time\n\nFollow @moatstv 609 Insta: @gayatrigalloway #Economist #Russia #Time #China #NorthKorea #1930s #Fascism"
+        "id": "TomBnvcQ-R4",
+        "title": "SHAKEN AND STIRRED | Sabre rattling by MI6’s ‘M’ | US firing squad | Hamas chief hit | Gaza drowns",
+        "url": "https://www.youtube.com/watch?v=TomBnvcQ-R4",
+        "date": "2026-12-06T13:41:48+00:00",
+        "description": "EPISODE 610\n\nSHAKEN AND STIRRED | Sabre rattling by MI6’s ‘M’ | US firing squad | Hamas chief hit | Gaza drowns\n\nAnd are you scared of AI?\n\nTonight, George Galloway is shaken and stirred: sabre rattling by MI6’s ‘M’, a US firing squad, a Hamas chief hit, and Gaza drowns. He is joined by Father Dominic Quinn, and by Chris Hedges, journalist, writer and host of The Chris Hedges Report, for a requiem for Gaza — and a look at the priests standing against genocide.\n\nJoining George:\n\n🎙️ Father Dominic Quinn, on priests against genocide.\n\n🎙️ Chris Hedges, journalist, writer and host of The Chris Hedges Report, on Gaza.\n\nPlus:\n• Sabre rattling by MI6’s ‘M’\n• US firing squad\n• Hamas chief hit\n• Gaza drowns\n• Gayatri Galloway’s social media news update\n• Your calls and your say\n\n📊 LIVE POLL: Are you scared of AI?\n\n📞 Have your say:\nUS: +1 855 506 6287\nUK: +44 800 229 4411\nWW: 0044 203 966 2625\n\nWatch live on YouTube and Facebook. Call in. Comment. Share.\n\nTWEET: @GeorgeGalloway\nTWEET: @MOATSTV"
       }
     }
   ],
   "errors": [
-    "Agência Brasil: not well-formed (invalid token): line 38, column 476"
+    "Agência Brasil: not well-formed (invalid token): line 107, column 476"
   ]
 }
