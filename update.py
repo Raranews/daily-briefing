@@ -69,19 +69,20 @@ BRICS = [
      "kind": "rss", "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml", "sort": True},
 ]
 
-CHANNELS = [
-    # Judging Freedom is the template for the new format: every full stream
-    # that aired in the last 24 hours, under its original YouTube title, with a
-    # five-paragraph summary written from the video's transcript.
-    {"name": "Judging Freedom",  "slug": "judging-freedom",  "id": "UCDkEYb-TXJVWLvOokshtlsw",
-     "mode": "last24h", "headline": "original", "transcript": True},
+# Every channel: each full video or stream that went out in the last 24 hours,
+# under its original YouTube title, with a five-paragraph summary written from
+# the video's transcript. If a channel posted nothing in the last 24 hours, its
+# latest full episode stays up.
+FORMAT = {"mode": "last24h", "headline": "original", "transcript": True}
+CHANNELS = [dict(c, **FORMAT) for c in [
+    {"name": "Judging Freedom",  "slug": "judging-freedom",  "id": "UCDkEYb-TXJVWLvOokshtlsw"},
     {"name": "Double Down News", "slug": "double-down-news", "id": "UCeRYN0tYBQVrC2cKsxJjdow"},
     {"name": "Glenn Diesen",     "slug": "glenn-diesen",     "id": "UCZFCDIHTe9HGxtIuVDpBz7g"},
     {"name": "Chris Hedges",     "slug": "chris-hedges",     "id": "UCEATT6H3U5lu20eKPuHVN8A"},
     {"name": "The Grayzone",     "slug": "the-grayzone",     "id": "UCEXR8pRTkE2vFeJePNe9UcQ"},
     {"name": "Tucker Carlson",   "slug": "tucker-carlson",   "id": "UCGttrUON87gWfU6dMWm1fcA"},
     {"name": "George Galloway",  "slug": "george-galloway",  "id": "UCf_HItERkRB3vnkWt2RSOLg"},
-]
+]]
 
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
@@ -310,7 +311,11 @@ def fetch():
     print(f"Saved {FETCHED.relative_to(ROOT)}")
     for w in out["western"] + out["brics"]:
         print(f"  {w['name']}: {len(w['headlines'])} headlines")
-    need = [(c, v) for c in out["videos"] for v in c["videos"] if v["id"] not in done]
+    # a transcript channel needs a summary written from the transcript, even if
+    # an older description-based one exists
+    need = [(c, v) for c in out["videos"] for v in c["videos"]
+            if v["id"] not in done
+            or (c.get("transcript") and done[v["id"]].get("basis") != "transcript")]
     print(f"Videos needing a summary: {len(need)}")
     for c, v in need:
         how = "FROM TRANSCRIPT, 5 paragraphs" if c.get("transcript") else "from description"

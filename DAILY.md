@@ -9,14 +9,15 @@ python3 update.py fetch
 This saves headlines and the YouTube videos to `data/fetched.json`, and prints
 which videos still need a summary. Only full-length videos (at least 15
 minutes) are used, so short clips, Shorts and upcoming streams are left out.
-- Most channels: their 3 newest full-length videos.
-- Judging Freedom: every stream that aired in the last 24 hours. These are
-  marked `[FROM TRANSCRIPT, 5 paragraphs]` in the list (see 2a).
+- Every channel: each full-length video that aired in the last 24 hours. If a
+  channel has none, its newest full-length video is used instead (the fetch
+  logs this). All of them are marked `[FROM TRANSCRIPT, 5 paragraphs]` in the
+  list (see 2a).
 
 If it reports that a channel has fewer videos than expected, mention that in
 the final report.
 
-## 2a. Videos marked FROM TRANSCRIPT (currently Judging Freedom)
+## 2a. Videos marked FROM TRANSCRIPT (all seven YouTube channels)
 For each of these, read the transcript in the built-in browser
 (the `mcp__Claude_Browser__*` tools):
 1. Open `https://www.youtube.com/watch?v=VIDEO_ID` (with `preview_start` for
