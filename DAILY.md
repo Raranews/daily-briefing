@@ -6,8 +6,11 @@ Work in this folder (`~/Documents/daily-briefing`). Do these steps in order.
 ```bash
 python3 update.py fetch
 ```
-This saves headlines and each channel's newest video to `data/fetched.json`
-and prints which videos still need a summary.
+This saves headlines and each channel's 3 newest full-length videos (at least
+15 minutes long, so short clips, Shorts and upcoming streams are left out) to
+`data/fetched.json`, and prints which videos still need a summary. If it
+reports that a channel has fewer than 3 full-length videos, mention that in
+the final report.
 
 ## 2. Write summaries for the new videos
 For each video it lists, add an entry to `data/summaries.json`, keyed by the

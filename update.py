@@ -96,6 +96,15 @@ def get(url, method="GET"):
         return r.read()
 
 
+def parse_xml(data):
+    """Parse a feed, dropping stray control characters that some outlets
+    accidentally include and that would otherwise make the feed unreadable."""
+    try:
+        return ET.fromstring(data)
+    except ET.ParseError:
+        return ET.fromstring(re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", data))
+
+
 def clean(text):
     return re.sub(r"\s+", " ", html.unescape(text or "")).strip()
 
@@ -111,7 +120,7 @@ def item_date(it):
 
 
 def rss_headlines(url, n=3, sort=False):
-    root = ET.fromstring(get(url))
+    root = parse_xml(get(url))
     items = root.findall(".//item") or root.findall(".//rss1:item", NS)
     if sort:  # for feeds that list by time rather than editors' top stories
         items = sorted(items, key=item_date, reverse=True)
@@ -144,7 +153,7 @@ def rss_headlines(url, n=3, sort=False):
 
 
 def cnn_headlines(url, n=3):
-    root = ET.fromstring(get(url))
+    root = parse_xml(get(url))
     rows = []
     for u in root.findall("sm:url", NS):
         loc = clean(u.findtext("sm:loc", namespaces=NS))
@@ -158,47 +167,66 @@ def cnn_headlines(url, n=3):
     return [r[1] for r in rows[:n]]
 
 
-def is_short(video_id):
-    """YouTube answers /shorts/<id> with 200 only for Shorts."""
-    try:
-        class NoRedirect(urllib.request.HTTPRedirectHandler):
-            def redirect_request(self, *a, **k):
-                return None
-        opener = urllib.request.build_opener(NoRedirect)
-        req = urllib.request.Request(f"https://www.youtube.com/shorts/{video_id}", headers=UA, method="HEAD")
-        return opener.open(req, timeout=15).status == 200
-    except urllib.error.HTTPError:
-        return False
-    except Exception:
-        return False
+MIN_MINUTES = 15   # full episodes only: clips, Shorts and trailers are shorter
+VIDEOS_PER_CHANNEL = 3
 
 
-def newest_video(channel_id):
-    root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"))
+def video_length_minutes(video_id):
+    """Length of a video in minutes, read from its public YouTube page.
+    Upcoming premieres and streams that are still live have no length yet (0)."""
+    page = get(f"https://www.youtube.com/watch?v={video_id}").decode("utf-8", "ignore")
+    if '"isUpcoming":true' in page or '"isLiveNow":true' in page:
+        return 0
+    m = re.search(r'"lengthSeconds":"(\d+)"', page)
+    return int(m.group(1)) / 60 if m else 0
+
+
+def channel_entries(channel_id):
+    """Recent uploads from three YouTube lists for the channel, newest first:
+    all uploads, full-length videos only, and past live streams. Each list
+    holds only its latest 15 items, so combining them reaches further back
+    on channels that post many short clips."""
+    tail = channel_id[2:]
+    urls = [f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+            f"https://www.youtube.com/feeds/videos.xml?playlist_id=UULF{tail}",
+            f"https://www.youtube.com/feeds/videos.xml?playlist_id=UULV{tail}"]
     now = datetime.now(timezone.utc)
-    entries = []
-    for e in root.findall("atom:entry", NS):
-        vid = e.findtext("yt:videoId", namespaces=NS)
-        pub = e.findtext("atom:published", namespaces=NS)
+    seen = {}
+    for u in urls:
         try:
-            when = datetime.fromisoformat(pub)
+            root = parse_xml(get(u))
         except Exception:
+            continue  # a channel without live streams has no live list
+        for e in root.findall("atom:entry", NS):
+            vid = e.findtext("yt:videoId", namespaces=NS)
+            try:
+                when = datetime.fromisoformat(e.findtext("atom:published", namespaces=NS))
+            except Exception:
+                continue
+            if vid in seen or when > now:  # duplicate, or scheduled for later
+                continue
+            seen[vid] = {
+                "id": vid,
+                "title": clean(e.findtext("atom:title", namespaces=NS)),
+                "url": f"https://www.youtube.com/watch?v={vid}",
+                "date": when.isoformat(),
+                "description": (e.findtext("media:group/media:description", namespaces=NS) or "").strip(),
+            }
+    return sorted(seen.values(), key=lambda v: v["date"], reverse=True)
+
+
+def latest_videos(channel_id, n=VIDEOS_PER_CHANNEL, min_minutes=MIN_MINUTES):
+    """The channel's n newest full-length videos (at least min_minutes long)."""
+    out = []
+    for v in channel_entries(channel_id)[:40]:
+        minutes = video_length_minutes(v["id"])
+        if minutes < min_minutes:
             continue
-        if when > now:  # scheduled premiere, not out yet
-            continue
-        entries.append((when, vid, e))
-    entries.sort(key=lambda x: x[0], reverse=True)  # the feed is not always in date order
-    for when, vid, e in entries:
-        if is_short(vid):
-            continue
-        return {
-            "id": vid,
-            "title": clean(e.findtext("atom:title", namespaces=NS)),
-            "url": f"https://www.youtube.com/watch?v={vid}",
-            "date": when.isoformat(),
-            "description": (e.findtext("media:group/media:description", namespaces=NS) or "").strip(),
-        }
-    return None
+        v["minutes"] = round(minutes)
+        out.append(v)
+        if len(out) == n:
+            break
+    return out
 
 
 def load_json(path, default):
@@ -227,21 +255,23 @@ def fetch():
             out[key].append(row)
     for c in CHANNELS:
         try:
-            v = newest_video(c["id"])
+            vs = latest_videos(c["id"])
         except Exception as ex:
-            v = None
+            vs = []
             out["errors"].append(f"{c['name']}: {ex}")
-        out["videos"].append({"name": c["name"], "slug": c["slug"], "video": v})
+        if len(vs) < VIDEOS_PER_CHANNEL:
+            out["errors"].append(f"{c['name']}: only {len(vs)} full-length videos found")
+        out["videos"].append({"name": c["name"], "slug": c["slug"], "videos": vs})
     FETCHED.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
     done = load_json(SUMMARIES, {})
     print(f"Saved {FETCHED.relative_to(ROOT)}")
     for w in out["western"] + out["brics"]:
         print(f"  {w['name']}: {len(w['headlines'])} headlines")
-    need = [v for v in out["videos"] if v["video"] and v["video"]["id"] not in done]
+    need = [(c["name"], v) for c in out["videos"] for v in c["videos"] if v["id"] not in done]
     print(f"Videos needing a summary: {len(need)}")
-    for v in need:
-        print(f"  {v['name']}: {v['video']['id']}  {v['video']['title']}")
+    for name, v in need:
+        print(f"  {name}: {v['id']}  ({v['minutes']} min)  {v['title']}")
     for e in out["errors"]:
         print("  ERROR", e)
 
@@ -252,20 +282,21 @@ def build():
         sys.exit("Run `python3 update.py fetch` first.")
     summaries = load_json(SUMMARIES, {})
     indie = []
-    for v in f["videos"]:
-        vid = v["video"]
+    for c in f["videos"]:
         videos = []
-        if vid:
+        for vid in c.get("videos", []):
             s = summaries.get(vid["id"], {})
             videos.append({
+                "id": vid["id"],
                 "title": s.get("headline") or vid["title"],
                 "originalTitle": vid["title"],
                 "date": vid["date"],
+                "minutes": vid.get("minutes"),
                 "url": vid["url"],
                 "summary": s.get("summary", ""),
                 "basis": s.get("basis", ""),
             })
-        indie.append({"name": v["name"], "slug": v["slug"], "videos": videos})
+        indie.append({"name": c["name"], "slug": c["slug"], "videos": videos})
 
     feed = {
         "updated": datetime.now().astimezone().isoformat(timespec="seconds"),
@@ -275,7 +306,7 @@ def build():
             {"id": "brics", "title": "BRICS Mainstream Media",
              "note": "Latest 3 headlines per outlet", "sources": f.get("brics", [])},
             {"id": "indie", "title": "Alternative & Independent Media",
-             "note": "Latest video from each channel", "sources": indie},
+             "note": "3 newest full episodes per channel", "sources": indie},
         ],
     }
     js = json.dumps(feed, ensure_ascii=False, indent=2).replace("</", "<\\/")
@@ -286,7 +317,7 @@ def build():
     if n != 1:
         sys.exit("Could not find the FEED markers in index.html.")
     INDEX.write_text(new, encoding="utf-8")
-    missing = [v["name"] for v in indie if v["videos"] and not v["videos"][0]["summary"]]
+    missing = sorted({c["name"] for c in indie for v in c["videos"] if not v["summary"]})
     print("index.html updated." + (f" Missing summaries: {', '.join(missing)}" if missing else ""))
 
 
