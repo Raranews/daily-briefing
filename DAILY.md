@@ -6,13 +6,50 @@ Work in this folder (`~/Documents/daily-briefing`). Do these steps in order.
 ```bash
 python3 update.py fetch
 ```
-This saves headlines and each channel's 3 newest full-length videos (at least
-15 minutes long, so short clips, Shorts and upcoming streams are left out) to
-`data/fetched.json`, and prints which videos still need a summary. If it
-reports that a channel has fewer than 3 full-length videos, mention that in
+This saves headlines and the YouTube videos to `data/fetched.json`, and prints
+which videos still need a summary. Only full-length videos (at least 15
+minutes) are used, so short clips, Shorts and upcoming streams are left out.
+- Most channels: their 3 newest full-length videos.
+- Judging Freedom: every stream that aired in the last 24 hours. These are
+  marked `[FROM TRANSCRIPT, 5 paragraphs]` in the list (see 2a).
+
+If it reports that a channel has fewer videos than expected, mention that in
 the final report.
 
-## 2. Write summaries for the new videos
+## 2a. Videos marked FROM TRANSCRIPT (currently Judging Freedom)
+For each of these, read the transcript in the built-in browser
+(the `mcp__Claude_Browser__*` tools):
+1. Open `https://www.youtube.com/watch?v=VIDEO_ID` (with `preview_start` for
+   the first one, then `navigate` in the same tab).
+2. Run this with the javascript tool. It pauses the video, opens the
+   "Show transcript" panel and returns the transcript text:
+   ```js
+   const sleep = ms => new Promise(r => setTimeout(r, ms));
+   await sleep(2500);
+   const vid = document.querySelector('video'); if (vid) vid.pause();
+   const exp = document.querySelector('#description-inline-expander #expand, tp-yt-paper-button#expand'); if (exp) exp.click();
+   await sleep(1000);
+   const btn = [...document.querySelectorAll('button')].find(b => /Show transcript/i.test(b.innerText || b.getAttribute('aria-label') || ''));
+   if (btn) btn.click();
+   let segs = [];
+   for (let i = 0; i < 20 && segs.length === 0; i++) { await sleep(700); segs = [...document.querySelectorAll('transcript-segment-view-model span')]; }
+   segs.map(e => e.textContent.trim()).filter(Boolean).join(' ').replace(/\[(music|applause)\]/gi,'').replace(/\s+/g,' ')
+   ```
+3. Write a **five-paragraph** summary that reads like a newspaper article:
+   - Paragraph 1 is the lede: who spoke, when, and their main argument.
+   - Paragraphs 2–5 each cover one main topic of the conversation, in order
+     of importance, with the guest's key claims attributed to them.
+   - Skip the show's opening monologue, advertisements and sign-off.
+   - The transcript is auto-generated, so names are often misspelled
+     ("Npalitano", "Mir Shammer"). Use the correct spellings.
+4. Save it with `"headline"` set to the video's original YouTube title,
+   exactly as in `data/fetched.json`, and `"basis": "transcript"`.
+
+If the browser isn't available or the transcript won't load, write the summary
+from the description as in step 2, set `"basis": "description"`, and say so in
+the final report.
+
+## 2. Write summaries for the other new videos
 For each video it lists, add an entry to `data/summaries.json`, keyed by the
 video id:
 

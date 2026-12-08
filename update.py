@@ -70,7 +70,11 @@ BRICS = [
 ]
 
 CHANNELS = [
-    {"name": "Judging Freedom",  "slug": "judging-freedom",  "id": "UCDkEYb-TXJVWLvOokshtlsw"},
+    # Judging Freedom is the template for the new format: every full stream
+    # that aired in the last 24 hours, under its original YouTube title, with a
+    # five-paragraph summary written from the video's transcript.
+    {"name": "Judging Freedom",  "slug": "judging-freedom",  "id": "UCDkEYb-TXJVWLvOokshtlsw",
+     "mode": "last24h", "headline": "original", "transcript": True},
     {"name": "Double Down News", "slug": "double-down-news", "id": "UCeRYN0tYBQVrC2cKsxJjdow"},
     {"name": "Glenn Diesen",     "slug": "glenn-diesen",     "id": "UCZFCDIHTe9HGxtIuVDpBz7g"},
     {"name": "Chris Hedges",     "slug": "chris-hedges",     "id": "UCEATT6H3U5lu20eKPuHVN8A"},
@@ -171,14 +175,17 @@ MIN_MINUTES = 15   # full episodes only: clips, Shorts and trailers are shorter
 VIDEOS_PER_CHANNEL = 3
 
 
-def video_length_minutes(video_id):
-    """Length of a video in minutes, read from its public YouTube page.
-    Upcoming premieres and streams that are still live have no length yet (0)."""
+def video_info(video_id):
+    """(length in minutes, time it went out) from the video's public YouTube page.
+    For a live stream the time is when the stream started, not when it was
+    first scheduled. Upcoming premieres and streams still live count as 0 min."""
     page = get(f"https://www.youtube.com/watch?v={video_id}").decode("utf-8", "ignore")
     if '"isUpcoming":true' in page or '"isLiveNow":true' in page:
-        return 0
+        return 0, None
     m = re.search(r'"lengthSeconds":"(\d+)"', page)
-    return int(m.group(1)) / 60 if m else 0
+    t = (re.search(r'"startTimestamp":"([^"]+)"', page)
+         or re.search(r'"uploadDate":"([^"]+)"', page))
+    return (int(m.group(1)) / 60 if m else 0), (t.group(1) if t else None)
 
 
 def channel_entries(channel_id):
@@ -219,14 +226,39 @@ def latest_videos(channel_id, n=VIDEOS_PER_CHANNEL, min_minutes=MIN_MINUTES):
     """The channel's n newest full-length videos (at least min_minutes long)."""
     out = []
     for v in channel_entries(channel_id)[:40]:
-        minutes = video_length_minutes(v["id"])
+        minutes, aired = video_info(v["id"])
         if minutes < min_minutes:
             continue
         v["minutes"] = round(minutes)
+        if aired:
+            v["date"] = aired
         out.append(v)
         if len(out) == n:
             break
     return out
+
+
+def videos_last_24h(channel_id, hours=24, min_minutes=MIN_MINUTES):
+    """Every full-length video or stream that went out in the last `hours`,
+    newest first. Streams are often scheduled days ahead, so we check the
+    actual start time rather than the date the stream was announced."""
+    now = datetime.now(timezone.utc)
+    cutoff = now.timestamp() - hours * 3600
+    out = []
+    for v in channel_entries(channel_id):
+        if datetime.fromisoformat(v["date"]).timestamp() < cutoff - 7 * 86400:
+            break  # announced more than a week before the window: too old
+        minutes, aired = video_info(v["id"])
+        if minutes < min_minutes or not aired:
+            continue
+        when = datetime.fromisoformat(aired.replace("Z", "+00:00"))
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        if when.timestamp() < cutoff:
+            continue
+        v["minutes"], v["date"] = round(minutes), when.isoformat()
+        out.append(v)
+    return sorted(out, key=lambda v: v["date"], reverse=True)
 
 
 def load_json(path, default):
@@ -255,23 +287,34 @@ def fetch():
             out[key].append(row)
     for c in CHANNELS:
         try:
-            vs = latest_videos(c["id"])
+            if c.get("mode") == "last24h":
+                vs = videos_last_24h(c["id"])
+                if not vs:  # e.g. a weekend with no shows: keep the latest episode up
+                    vs = latest_videos(c["id"], n=1)
+                    out["errors"].append(f"{c['name']}: nothing new in the last 24 hours; showing the latest episode")
+            else:
+                vs = latest_videos(c["id"])
+                if len(vs) < VIDEOS_PER_CHANNEL:
+                    out["errors"].append(f"{c['name']}: only {len(vs)} full-length videos found")
         except Exception as ex:
             vs = []
             out["errors"].append(f"{c['name']}: {ex}")
-        if len(vs) < VIDEOS_PER_CHANNEL:
-            out["errors"].append(f"{c['name']}: only {len(vs)} full-length videos found")
-        out["videos"].append({"name": c["name"], "slug": c["slug"], "videos": vs})
+        row = {"name": c["name"], "slug": c["slug"], "videos": vs}
+        for k in ("headline", "transcript"):
+            if c.get(k):
+                row[k] = c[k]
+        out["videos"].append(row)
     FETCHED.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
     done = load_json(SUMMARIES, {})
     print(f"Saved {FETCHED.relative_to(ROOT)}")
     for w in out["western"] + out["brics"]:
         print(f"  {w['name']}: {len(w['headlines'])} headlines")
-    need = [(c["name"], v) for c in out["videos"] for v in c["videos"] if v["id"] not in done]
+    need = [(c, v) for c in out["videos"] for v in c["videos"] if v["id"] not in done]
     print(f"Videos needing a summary: {len(need)}")
-    for name, v in need:
-        print(f"  {name}: {v['id']}  ({v['minutes']} min)  {v['title']}")
+    for c, v in need:
+        how = "FROM TRANSCRIPT, 5 paragraphs" if c.get("transcript") else "from description"
+        print(f"  {c['name']}: {v['id']}  ({v['minutes']} min)  [{how}]  {v['title']}")
     for e in out["errors"]:
         print("  ERROR", e)
 
@@ -288,7 +331,8 @@ def build():
             s = summaries.get(vid["id"], {})
             videos.append({
                 "id": vid["id"],
-                "title": s.get("headline") or vid["title"],
+                "title": vid["title"] if c.get("headline") == "original"
+                         else (s.get("headline") or vid["title"]),
                 "originalTitle": vid["title"],
                 "date": vid["date"],
                 "minutes": vid.get("minutes"),
@@ -306,7 +350,7 @@ def build():
             {"id": "brics", "title": "BRICS Mainstream Media",
              "note": "Latest 3 headlines per outlet", "sources": f.get("brics", [])},
             {"id": "indie", "title": "Alternative & Independent Media",
-             "note": "3 newest full episodes per channel", "sources": indie},
+             "note": "Full episodes only, no clips", "sources": indie},
         ],
     }
     js = json.dumps(feed, ensure_ascii=False, indent=2).replace("</", "<\\/")
