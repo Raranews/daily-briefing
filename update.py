@@ -71,8 +71,8 @@ BRICS = [
 
 # Every channel: each full video or stream that went out in the last 24 hours,
 # under its original YouTube title, with a five-paragraph summary written from
-# the video's transcript. If a channel posted nothing in the last 24 hours, its
-# latest full episode stays up.
+# the video's transcript. Channels with fewer than 3 new videos are topped up
+# with their most recent older full episodes, so each shows at least 3.
 FORMAT = {"mode": "last24h", "headline": "original", "transcript": True}
 CHANNELS = [dict(c, **FORMAT) for c in [
     {"name": "Judging Freedom",  "slug": "judging-freedom",  "id": "UCDkEYb-TXJVWLvOokshtlsw"},
@@ -290,9 +290,16 @@ def fetch():
         try:
             if c.get("mode") == "last24h":
                 vs = videos_last_24h(c["id"])
-                if not vs:  # e.g. a weekend with no shows: keep the latest episode up
-                    vs = latest_videos(c["id"], n=1)
-                    out["errors"].append(f"{c['name']}: nothing new in the last 24 hours; showing the latest episode")
+                for v in vs:
+                    v["new"] = True
+                if len(vs) < VIDEOS_PER_CHANNEL:
+                    # top up to 3 with the most recent older episodes
+                    have = {v["id"] for v in vs}
+                    older = [v for v in latest_videos(c["id"], n=VIDEOS_PER_CHANNEL + len(vs))
+                             if v["id"] not in have]
+                    vs += older[:VIDEOS_PER_CHANNEL - len(vs)]
+                if not any(v.get("new") for v in vs):
+                    out["errors"].append(f"{c['name']}: nothing new in the last 24 hours; showing the latest episodes")
             else:
                 vs = latest_videos(c["id"])
                 if len(vs) < VIDEOS_PER_CHANNEL:
@@ -341,6 +348,7 @@ def build():
                 "originalTitle": vid["title"],
                 "date": vid["date"],
                 "minutes": vid.get("minutes"),
+                "new": bool(vid.get("new")),
                 "url": vid["url"],
                 "summary": s.get("summary", ""),
                 "basis": s.get("basis", ""),
