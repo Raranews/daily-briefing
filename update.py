@@ -354,7 +354,7 @@ def build():
              "note": "3 headlines per outlet", "sources": f["western"]},
             {"id": "brics", "title": "BRICS Mainstream Media",
              "note": "Latest 3 headlines per outlet", "sources": f.get("brics", [])},
-            {"id": "indie", "title": "Alternative & Independent Media",
+            {"id": "indie", "title": "Independent Media",
              "note": "Full episodes only, no clips", "sources": indie},
         ],
     }
