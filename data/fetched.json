@@ -1,21 +1,21 @@
 {
-  "fetched": "2026-12-18T10:22:39+00:00",
+  "fetched": "2026-12-19T06:05:30+00:00",
   "western": [
     {
       "name": "BBC News",
       "site": "https://www.bbc.com/news",
       "headlines": [
         {
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
         },
         {
-          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o"
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
         },
         {
-          "title": "How one AI tool is supercharging hacking",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+          "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo"
         }
       ]
     },
@@ -24,16 +24,16 @@
       "site": "https://www.cnn.com",
       "headlines": [
         {
-          "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
-          "url": "https://www.cnn.com/2026/12/18/economy/lutnick-ai-chips-export-controls"
+          "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+          "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
         },
         {
-          "title": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
-          "url": "https://www.cnn.com/2026/12/18/politics/nvidia-investigations-documents-timeline"
+          "title": "Vulnerable Ukrainian children have become prey for those seeking child sex abuse material",
+          "url": "https://www.cnn.com/2026/12/19/europe/ukraine-child-sexual-abuse-russia-war-intl"
         },
         {
-          "title": "Why white extremists are hung up on saying ‘Europa’",
-          "url": "https://www.cnn.com/2026/12/18/us/word-of-week-europa-white-extremists-cec"
+          "title": "Eileen Gu was already walking an impossible tightrope. Now she’s fallen out of favor over Jacky Liang’s death",
+          "url": "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk"
         }
       ]
     },
@@ -42,16 +42,16 @@
       "site": "https://www.theguardian.com/international",
       "headlines": [
         {
-          "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-          "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
         },
         {
-          "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-          "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
+          "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
         },
         {
-          "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords"
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
         }
       ]
     },
@@ -60,16 +60,16 @@
       "site": "https://www.foxnews.com",
       "headlines": [
         {
-          "title": "Republicans erupt after farm bill leaves out ban on Chinese farmland purchases",
-          "url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases"
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
         },
         {
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
-          "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files"
+          "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+          "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response"
         },
         {
-          "title": "Christmas break in New York's public school system sparks backlash from frustrated parents and teachers",
-          "url": "https://www.foxnews.com/us/christmas-break-new-yorks-public-school-system-sparks-backlash-from-frustrated-parents-teachers"
+          "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+          "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster"
         }
       ]
     },
@@ -78,16 +78,16 @@
       "site": "https://www.dw.com/en",
       "headlines": [
         {
-          "title": "Mudslide in Peruvian Andes causes death and destruction",
-          "url": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655"
+          "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+          "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465"
         },
         {
-          "title": "US Congress votes overwhelmingly to ban Chinese cars",
-          "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621"
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434"
         },
         {
-          "title": "Why UN's search for a new leader has proven to be so difficult",
-          "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026"
+          "title": "Trump calls Taiwan-made chips 'made in China'",
+          "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398"
         }
       ]
     }
@@ -98,16 +98,16 @@
       "site": "https://tass.com",
       "headlines": [
         {
-          "title": "Fesco’s revenue rises by 18% in first ten months of 2026",
-          "url": "https://tass.com/economy/2237621"
+          "title": "Some of Russia’s neighbors say ready to host nuclear weapons — diplomat",
+          "url": "https://tass.com/politics/2238235"
         },
         {
-          "title": "Japan maintains its three non-nuclear principles unchanged",
-          "url": "https://tass.com/world/2237601"
+          "title": "Trump says he views about ten candidates for US envoy to UN",
+          "url": "https://tass.com/world/2238231"
         },
         {
-          "title": "Estonia plans to build 300 bunkers on Russian border by end of 2027 — defense minister",
-          "url": "https://tass.com/world/2237613"
+          "title": "Zaluzhny resigns as ambassador to return to political arena — portal",
+          "url": "https://tass.com/world/2238229"
         }
       ],
       "country": "Russia"
@@ -123,16 +123,16 @@
       "site": "https://www.presstv.co.uk",
       "headlines": [
         {
-          "title": "US threatens to sanction African states over partnership deal with Iran",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/18/783462/us-threatens-to-slap-sanctions-on-african-states-over-iran-ties"
+          "title": "Iran rejects ties with two convicted nationals in UK, warns of Iranophobia",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/19/783521/iran-categorically-rejects-ties-with-two-convicted-nationals-in-uk-warns-of-iranophobia"
         },
         {
-          "title": "Hosting US troops in civilian areas means complicity: Iran warns Persian Gulf states",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/17/783449/hosting-us-troops-in-civilian-areas-means-complicity-iran-warns-persian-gulf-states"
+          "title": "'America's own troops can't stomach its war crimes': Iranian official reacts to soldier's suicide",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/19/783514/americas-troops-cant-stomach-war-crimes-iranian-official-reacts-to-soldiers-suicide-report"
         },
         {
-          "title": "Two more violating tankers strike mines in Hormuz Strait",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/17/783448/two-more-violating-tankers-strike-mines-in-hormuz-strait"
+          "title": "Iran rejects EU official's ‘export chaos’ accusation, says bloc’s deference to US fuels instability",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/18/783513/iran-rejects-eu-officials-export-chaos-accusation-says-blocs-deference-to-us-fuels-instability"
         }
       ],
       "country": "Iran"
@@ -142,16 +142,16 @@
       "site": "https://www.cgtn.com",
       "headlines": [
         {
-          "title": "Why El Niño impacts will persist beyond the ocean warming peak",
-          "url": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html"
+          "title": "Chinese FM holds talks with Tajik counterpart",
+          "url": "https://news.cgtn.com/news/2026-12-19/Chinese-FM-holds-talks-with-Tajik-counterpart-1SZEhyDp9Oo/p.html"
         },
         {
-          "title": "Protesters in Yemen’s Taiz demand an end to Houthi blockade",
-          "url": "https://newsus.cgtn.com/news/2026-12-18/Protesters-in-Yemen-s-Taiz-demand-an-end-to-Houthi-blockade-1SXZR7Db2Jq/p.html"
+          "title": "China's top legislator pays official goodwill visit to Indonesia",
+          "url": "https://news.cgtn.com/news/2026-12-19/China-s-top-legislator-pays-official-goodwill-visit-to-Indonesia-1SZCsuPhCLu/p.html"
         },
         {
-          "title": "Chinese woman seeks justice after forced into sexual slavery at 14",
-          "url": "https://newsus.cgtn.com/news/2026-12-18/Chinese-woman-seeks-justice-after-forced-into-sexual-slavery-at-14-1SXZFBw6z6g/p.html"
+          "title": "Former US Mayor on importance of US-China people-to-people relations",
+          "url": "https://newsus.cgtn.com/news/2026-12-19/Former-US-Mayor-on-importance-of-US-China-people-to-people-relations--1SZzjXQnEgo/p.html"
         }
       ],
       "country": "China"
@@ -161,16 +161,16 @@
       "site": "https://www.thehindu.com",
       "headlines": [
         {
-          "title": "India had received FDI commitment of $250 billion from Canada: Piyush Goyal",
-          "url": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece"
+          "title": "One of two shooters involved in Punjab Congress leader’s murder held in Ghaziabad: Mohali police",
+          "url": "https://www.thehindu.com/news/national/one-of-two-shooters-involved-in-punjab-congress-leaders-murder-held-in-ghaziabad-mohali-police/article71834211.ece"
         },
         {
-          "title": "Bengal mine explosion LIVE updates: Centre forms high-level panel to probe Chinakuri coal mine blast, toll hits 42",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
+          "title": "Manusmriti burning: Programme to mark 99th year of historic event in Kalaburagi on December 25",
+          "url": "https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece"
         },
         {
-          "title": "Assam has become ‘second Palestine’, bulldozers being used instead of missiles: Congress MLA",
-          "url": "https://www.thehindu.com/news/national/assam/assam-has-become-second-palestine-bulldozers-being-used-instead-of-missiles-congress-mla/article71830587.ece"
+          "title": "Puthukkad flyover in Keralam: Action committee to intensify protest over public hardship",
+          "url": "https://www.thehindu.com/news/national/kerala/puthukkad-flyover-in-keralam-action-committee-to-intensify-protest-over-public-hardship/article71834194.ece"
         }
       ],
       "country": "India"
@@ -180,16 +180,16 @@
       "site": "https://agenciabrasil.ebc.com.br/en",
       "headlines": [
         {
-          "title": "Lula to keep health minister in next administration",
-          "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2026-12/lula-keep-health-minister-next-administration"
+          "title": "Catalog compiles data on nearly 190,000 Brazilian species",
+          "url": "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-12/catalog-compiles-data-nearly-190000-brazilian-species"
         },
         {
-          "title": "Brazil assesses over 80% of endemic flora in three biomes",
-          "url": "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-12/brazil-assesses-over-80-endemic-flora-three-biomes"
+          "title": "Brazil to purchase another 127,000 doses of mpox vaccine",
+          "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2026-12/brazil-purchase-another-127000-doses-mpox-vaccine"
         },
         {
-          "title": "Lula announces Márcio Fernando Elias Rosa as defense minister",
-          "url": "https://agenciabrasil.ebc.com.br/en/politica/noticia/2026-12/lula-announces-marcio-fernando-elias-rosa-defense-minister"
+          "title": "Brazil praises WTO decision on US tariffs on Brazil",
+          "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/brazil-praises-wto-decision-us-tariffs-brazil"
         }
       ],
       "country": "Brazil"
@@ -238,40 +238,24 @@
     {
       "name": "Glenn Diesen",
       "slug": "glenn-diesen",
-      "videos": [],
+      "videos": [
+        {
+          "id": "wy-SErUfETI",
+          "title": "General Erich Vad: NATO Is Provoking Russian Military Retaliation",
+          "url": "https://www.youtube.com/watch?v=wy-SErUfETI",
+          "date": "2026-12-18T10:00:28-08:00",
+          "description": "Erich Vad is a retired German brigadier general who served as military adviser to Chancellor Angela Merkel from 2006 to 2013. He is a prominent military and security analyst who has repeatedly warned against the escalation of NATO’s confrontation with Russia and advocated a diplomatic resolution to the war in Ukraine.\n\nFollow Prof. Glenn Diesen: \nSubstack: https://glenndiesen.substack.com/ \nX/Twitter: https://x.com/Glenn_Diesen\nPatreon: https://www.patreon.com/glenndiesen \n\nSupport the research by Prof. Glenn Diesen: \nPayPal: https://www.paypal.com/paypalme/glenndiesen\nBuy me a Coffee: buymeacoffee.com/gdieseng\nGo Fund Me: https://gofund.me/09ea012f\nBuy Diesen merchandise: https://diesen-shop.fourthwall.com/en-nok\n\nBooks by Prof. Glenn Diesen: \nhttps://www.amazon.com/stores/author/B09FPQ4MDL \n\n00:00 Introduction to the Conversation\n01:08 Assessing Europe's Strategy Towards Russia\n10:31 The Need for a New European Peace Order\n15:43 Historical Context and Lessons Learned\n24:08 Revisiting Security Concepts in International Relations\n28:45 The Shifting Dynamics of US-European Relations\n30:57 The Multipolar World and Europe's Role\n36:25 The Dangers of Moralizing International Politics\n41:56 Germany's Historical Influence on Foreign Policy\n47:39 The Pathway to Peace in Ukraine",
+          "minutes": 56,
+          "new": true
+        }
+      ],
       "headline": "original",
       "transcript": true
     },
     {
       "name": "Chris Hedges",
       "slug": "chris-hedges",
-      "videos": [
-        {
-          "id": "JmCqUlBgy_8",
-          "title": "An Excerpt From My New Book, 'Requiem for Gaza'",
-          "url": "https://www.youtube.com/watch?v=JmCqUlBgy_8",
-          "date": "2026-12-17T17:02:40-08:00",
-          "description": "Joe Sacco and I interviewed 29 Palestinian families who fled Gaza to Egypt. We tell the story of the genocide through their experiences.\n\nSupport my independent journalism at Substack: https://chrishedges.substack.com/\n\nFollow The Chris Hedges Report on social media: https://linktr.ee/chrishedges",
-          "minutes": 17,
-          "new": true
-        },
-        {
-          "id": "KyE1J34yCQM",
-          "title": "Will the Left Democrats Change the Party From Within? (w/ Kshama Sawant) | TCHR",
-          "url": "https://www.youtube.com/watch?v=KyE1J34yCQM",
-          "date": "2026-12-16T17:53:53-08:00",
-          "description": "Kshama Sawant of Workers Strike Back argues that we must defeat the Democratic Party and build an independent party of workers to make any gains against the capitalist class.\n\nSupport my independent journalism at Substack: https://chrishedges.substack.com/\n\nFollow The Chris Hedges Report on social media: https://linktr.ee/chrishedges",
-          "minutes": 46
-        },
-        {
-          "id": "YZ2nCFlFQq0",
-          "title": "LIVE Q&A: Discussing Dostoyevsky's 'Crime and Punishment'",
-          "url": "https://www.youtube.com/watch?v=YZ2nCFlFQq0",
-          "date": "2026-12-12T00:01:48+00:00",
-          "description": "Join me at 7:00pm ET on Dec. 11 for a livestream in which we will discuss Fyodor Dostoevsky’s Crime and Punishment. I have been teaching the novel this fall to students in the college degree program offered by Rutgers University in a New Jersey prison. Dostoevsky, who was on death row and held for in solitary confinement, understood the reality my students endure. Try and read the book before joining. Come with questions to put in the chat.\n\nIf you have already read the book, we will also pull questions and comments from the comment section of this Substack post. To comment here, you must be a paid subscriber — see you on December 11!",
-          "minutes": 46
-        }
-      ],
+      "videos": [],
       "headline": "original",
       "transcript": true
     },
@@ -285,32 +269,7 @@
     {
       "name": "Tucker Carlson",
       "slug": "tucker-carlson",
-      "videos": [
-        {
-          "id": "09VCqB9xBtU",
-          "title": "UPDATE: Tucker on the New Israeli Government, the Genocide in Gaza, and America’s Degradation",
-          "url": "https://www.youtube.com/watch?v=09VCqB9xBtU",
-          "date": "2026-12-16T17:31:57-08:00",
-          "description": "Thirty six Israeli children were killed on October 7. In response, the Israelis have murdered more than 21,000 children in Gaza. The people who think that’s ok are destroying the United States.\n\nPaid partnerships with:\n\nDose: Daily supplements for the systems that support you. Use code TUCKER for 35% at https://dosedaily.co/tucker \n\nBrooklyn Bedding: Get 30% off sitewide with promo code TUCKER at https://brooklynbedding.com\n\nDefend: Enter code \"Tucker\" for 20% off your purchase at https://defendcellcam.com\n\nAmerican Financing: NMLS 182334, nmlsconsumeraccess.org. Average savings based on borrowers who save over $199.99. Call 800-685-5696 or visit http://www.AmericanFinancing.net/Tucker.\n\nLast Country Supply: Put your fears at ease. Stock up on survival essentials at https://lastcountrysupply.com/tucker\n\n#TuckerCarlson #Gaza #Israel #Jewish #Hamas #Palestinian #Palestine #Israeli #Christian #bible #MikeHuckabee #Netanyahu #news #politics #podcast \n\nChapters:\n0:00 Monologue\n43:39 Why Khan Left Washington Politics to Work in Humanitarian Aid\n51:19 What Khan Saw in Iraq\n54:43 How Khan Snuck in to Gaza\n57:46 Did Khan Ever Feel Threatened by Hamas?\n59:23 What Khan Saw in Gaza\n1:03:42 How Many Palestinians Have Been Killed in Gaza?\n1:07:41 Will There Be Change With Israel's New Government?\n1:11:39 Did the White House Know What Was Happening?\n1:16:41 What's the Plan for the Gazans?\n1:23:10 The Fakeness of the Board of Peace and Gaza Humanitarian Foundation\n1:31:47 How Khan Is Helping Gaza\n1:34:52 Is Israel Providing Any Aid to Gaza?\n1:42:59 How Hard Is It to Get Aid into Gaza?\n1:49:28 Why Hasn't Anyone in the US Government Done Anything About This?\n1:55:08 How Is Khan Treated When He Talks About This?\n1:56:14 The Real Reason Republicans Lost the Midterms\n1:59:50 What Is Life Like for a Family in Gaza?\n2:05:31 How Can People Help?\n2:09:43 The Sad Lives of Ted Cruz and Mike Huckabee",
-          "minutes": 132
-        },
-        {
-          "id": "_v4TObRZciI",
-          "title": "Debunking the Zionist Myths That Hijacked Christianity: The Rapture, War and God’s Chosen People",
-          "url": "https://www.youtube.com/watch?v=_v4TObRZciI",
-          "date": "2026-12-14T10:00:30-08:00",
-          "description": "David Gornoski explains why Mike Huckabee’s theology is not only heresy, but a sad, powerless imitation of Christianity. \n\nHis new book, “Jesus vs Zionism: How America Left Christ Behind” is available now on TuckerCarlsonBooks.com\n\nDavid Gornoski is a writer, broadcaster, and podcaster on politics, culture, and anthropology. He is the author of the new book Jesus vs Zionism: How America Left Christ Behind, published by Tucker Carlson Books. His shows A Neighbor’s Choice and Things Hidden examine the relation between current events and myth, as well as showcase breakthroughs in science and technology with his co-host, physicist Dr. Weiping Yu. Follow him on X @DavidGornoski or email him at hello@aneighborschoice.com\n\nPaid partnerships with:\n\nEthos: Protect your family with life insurance from Ethos. Get up to $3 million in coverage in as little as 10 minutes at https://ethos.com/TUCKER\n\nStopBox USA: Get firearm security redesigned and save 10% off @StopBoxUSA with code TUCKER at https://stopboxusa.com/TUCKER\n\nAmerican Financing: NMLS 182334, nmlsconsumeraccess.org. Average savings based on borrowers who save over $199.99. Call 800-685-5696 or visit http://www.AmericanFinancing.net/Tucker.\n\nHallow Prayer App: Get 3 months free at https://Hallow.com/Tucker\n\nReminisce Angus Ranch: Holiday stocking stuffers are here! Shop now at Remangus.com\n\nBattalion Metals: Give a gift that lasts generations: https://battalionmetals.com/tucker\n\n#TuckerCarlson #God #Jesus #demons #ancient #rapture #Gaza #Christianity #Israel #Jewish #bible #Christian #news #politics #podcast\n\nChapters:\n0:00 Intro\n0:44 Growing up the Son of a Preacher in the Christian Zionist World\n2:16 What Is Christian Zionism?\n8:53 Is Jesus Even at the Center of Christian Zionism?\n11:39 The Bible Verse Mike Huckabee Gets Wrong\n16:04 Is Christian Zionism a Religion of Genetics?\n20:19 John Hagee and the “Fast Pass” to Heaven\n22:32 The Sign of Jonah and the Prophet Who Hated His Enemies\n39:32 Gaza, the Sword, and the Power of Turning the Other Cheek\n44:35 Can a Pastor Ever Say “This War Is Good”?\n50:19 The Demons of the Underworld and the Ancient Ritual of Human Sacrifice\n1:07:21 Pharisees, Sadducees, and the “Little Caesars” of the New Right\n1:10:08 The Tower of Babel, Usury, and Why Jesus Opposed Debt Slavery\n1:19:05 Is It Time to Repent of Christian Zionism?\n1:26:04 How Churchgoers Are Reacting to This Message",
-          "minutes": 92
-        },
-        {
-          "id": "3RmoP8PUl8I",
-          "title": "Israeli Journalist Exposes the Jewish Terrorist Network That Infiltrated American Politics",
-          "url": "https://www.youtube.com/watch?v=3RmoP8PUl8I",
-          "date": "2026-12-11T10:00:10-08:00",
-          "description": "Ever heard of the Kahanist terror network? Probably not, but it’s murdered a lot of people. According to Israeli journalist David Sheen, a shocking number of American officials support it.\n\nSee David’s investigation into the shocking murder of a Palestinian American activist in the new TCN documentary, “Who Killed Alex Odeh?”\n\nDavid Sheen is an investigative journalist and filmmaker who covers religious extremism and political violence in Israel and Palestine. He is the journalist at the center of 'Who Killed Alex Odeh?', a documentary investigating the unsolved 1985 assassination of a Palestinian-American civil rights activist.\n\nPaid partnerships with:\n\nTecovas: Step into premium comfort with handcrafted boots from Tecovas - get 10% off your pair right now by signing up for emails and texts at https://tecovas.com/tucker\n\nBaerskin: Get your $40 voucher toward a BaerSkin Hoodie 5.0 by texting TUCKER to 36912 or by visiting https://baer.skin/tucker\n\nCardiff: Get same-day business funding up to $500,000 with a quick 3-minute application and no personal credit impact ($12B+ funded) at https://Cardiff.co/TUCKER\n\nAmerican Financing: NMLS 182334, nmlsconsumeraccess.org. Average savings based on borrowers who save over $199.99. Call 800-685-5696 or visit http://www.AmericanFinancing.net/Tucker.\n\nTCN: Watch 'Who Killed Alex Odeh?' on TuckerCarlson.com. \n\n#TuckerCarlson #Israel #Jewish #Talmud #Torah #Noahide #Trump #FBI #BenShapiro #Christianity #Christian #Jerusalem #news #politics #podcast\n\nChapters:\n0:00 Jewish Terrorists and the Murder of Alex Odeh\n12:09 Where Did the Money Come From?\n14:15 The Attacks on Interracial Relationships \n21:55 Meir Kahane and the Kahanist Movement\n27:52 The Talmud vs. the Torah\n38:17 How Are Secular Jews in Israel Viewed? \n44:42 Noahide Laws and the Kahanist View Towards Christians\n46:11 What Does Judaism Teach About Jesus Christ?\n51:14 Do Christian Zionists Know What They're Funding?\n1:01:33 Ben Shapiro, the Noahide Laws, and the Rabbis Who Banned Renting to Non-Jews\n1:15:29 The Blueprint for a Jewish Empire in the Middle East\n1:28:20 How Kahane’s Followers Took Over Netanyahu’s Party\n1:42:29 The Jerusalem Embassy, the Dome of the Rock Plot, and Ben-Gvir’s Temple Mount\n1:58:07 Why Israel Loves Trump\n2:14:11 Who Killed Alex Odeh?\n2:22:06 Why Israel Won’t Help the FBI?",
-          "minutes": 148
-        }
-      ],
+      "videos": [],
       "headline": "original",
       "transcript": true
     },
@@ -324,11 +283,11 @@
   ],
   "errors": [
     "RT: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-    "Judging Freedom: The read operation timed out",
+    "Judging Freedom: nothing new in the last 24 hours; showing the latest episodes",
     "Double Down News: nothing new in the last 24 hours; showing the latest episodes",
-    "Glenn Diesen: The read operation timed out",
-    "The Grayzone: The read operation timed out",
+    "Chris Hedges: nothing new in the last 24 hours; showing the latest episodes",
+    "The Grayzone: nothing new in the last 24 hours; showing the latest episodes",
     "Tucker Carlson: nothing new in the last 24 hours; showing the latest episodes",
-    "George Galloway: The read operation timed out"
+    "George Galloway: nothing new in the last 24 hours; showing the latest episodes"
   ]
 }
